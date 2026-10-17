@@ -10,9 +10,7 @@ A person carries a smartwatch and a smartphone across a flexible deck. This code
 
 | | |
 |---|---|
-| Paper | Indirect Sensing of Civil Structures through Human-Carried Mobile Devices: Effects of Structural Properties, Excitation, and Sensor Noise. Babazade and Lüleci, under review. |
-| Pages | [covdetbaba.github.io/human-carried-indirect-sensing](https://covdetbaba.github.io/human-carried-indirect-sensing/) |
-| Authors | Jovdat Babazade and Furkan Lüleci (supervisor), Department of Civil and Environmental Engineering, Louisiana State University |
+| Authors | Jovdat Babazade and Dr. Furkan Lüleci, Department of Civil and Environmental Engineering, Louisiana State University |
 | License | All rights reserved by Jovdat Babazade and Furkan Lüleci. Free to run and study with credit. See [LICENSE](LICENSE). |
 
 ## 1. What is modelled

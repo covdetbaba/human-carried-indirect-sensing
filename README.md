@@ -95,15 +95,4 @@ python3 animations.py             # rebuild the animation pages and the GIF
 | `data/explorer_walking.json` | 1207 stored walking configurations: curves, deck modes, gait lines, index. |
 | `data/explorer_standing.json` | 1015 stored standing configurations. |
 
-## 6. Cite
-
-```bibtex
-@article{babazade_human_carried,
-  author = {Babazade, Jovdat and Luleci, Furkan},
-  title  = {Indirect Sensing of Civil Structures through Human-Carried Mobile Devices: Effects of Structural Properties, Excitation, and Sensor Noise},
-  year   = {2026},
-  note   = {Under review}
-}
-```
-
 © 2026 Jovdat Babazade and Furkan Lüleci. All rights reserved.

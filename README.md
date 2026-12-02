@@ -4,60 +4,60 @@
 
 Contributors: [@covdetbaba](https://github.com/covdetbaba) (Jovdat Babazade) · [@furkan-luleci](https://github.com/furkan-luleci) (Furkan Lüleci)
 
-A person carries a smartwatch and a smartphone across a flexible deck. This code simulates the person and the deck together and records what the devices measure.
+A person carries a smartwatch and a smartphone across a flexible deck. This code simulates the person and the deck as one coupled system and records the signals that the devices measure.
 
-![A person walks across the deck. Below, the vertical acceleration of the left wrist and left hip devices.](media/crossing.gif)
+![Simulated crossing of the deck by a walking person. The lower panel shows the vertical acceleration measured by the left-wrist and left-hip devices.](media/crossing.gif)
 
 | | |
 |---|---|
 | Authors | Jovdat Babazade and Dr. Furkan Lüleci, Department of Civil and Environmental Engineering, Louisiana State University |
-| License | All rights reserved by Jovdat Babazade and Furkan Lüleci. Free to run and study with credit. See [LICENSE](LICENSE). |
+| License | All rights reserved by Jovdat Babazade and Furkan Lüleci. This work may be run and studied free of charge, provided that credit is given to the authors. The full terms are given in [LICENSE](LICENSE). |
 
-## 1. What is modelled
+## 1. Model description
 
-**Deck.** Any flexible deck a person walks or stands on: a floor slab, a footbridge, a walkway. It is a simply supported OpenSeesPy model. The baseline is a 14 m concrete slab, 3 m wide and 0.2 m thick.
+**Deck.** The structure is any flexible deck on which a person walks or stands, such as a floor slab, a footbridge or a walkway. The deck is a simply supported model in OpenSeesPy. The baseline deck is a concrete slab with a span of 14 m, a width of 3 m and a thickness of 0.2 m.
 
-**Person.** Five masses (two hips, torso, two wrists) in three directions, 15 DOF in total. The walk includes the step force, step timing and arm swing. The person can also stand still at mid-span.
+**Person.** The body is represented by five lumped masses (two hips, the torso and two wrists). Each mass moves in three directions, which gives 15 degrees of freedom (DOF) in total. The walking model includes the step force, the step timing and the arm swing. The person can also stand still at mid-span.
 
-**Coupling.** Person and deck are solved together in every time step.
+**Coupling.** The person and the deck are solved together at every time step.
 
-**Devices.** A watch on each wrist and a phone on each hip, all triaxial, with sensor noise.
+**Devices.** A smartwatch is worn on each wrist and a smartphone is carried on each hip. All devices are triaxial and include sensor noise.
 
-**Excitation.** Three ambient shakers on the deck, plus the person.
+**Excitation.** The deck is excited by three ambient shakers and by the person.
 
-**Output.** For each configuration: the deck spectrum under the shakers alone, and the spectrum of each device over 20 records. The same walk on a rigid floor is kept for comparison.
+**Output.** For each configuration, the code returns the deck spectrum under the shaker excitation alone and the spectrum of each device over 20 records. The same walk on a rigid floor is retained for comparison.
 
-**Person's own lines.** The gait comb, arm swing, body modes and crossing rate are listed for every record, so a device peak can be told apart from the deck.
+**Spectral lines of the person.** The gait comb, the arm swing, the body modes and the crossing rate are listed for every record. A peak in a device spectrum can therefore be distinguished from a deck mode.
 
-**Observability index.** Each deck mode is scored on each device:
+**Observability index.** Each deck mode is scored on each device with the observability index (OI):
 
 OI = 100 · G · (F · P<sub>own</sub> · P<sub>bg</sub>)<sup>1/3</sup>
 
-F is frequency agreement with the deck mode, P<sub>own</sub> the peak's prominence on the device curve, P<sub>bg</sub> its height over the rigid-floor curve, and G is zero when the device curve does not rise above the rigid floor in the mode's band. A mode is unobservable below 27.5 and observable from 92.3.
+In this expression, F is the frequency agreement with the deck mode. P<sub>own</sub> is the prominence of the peak on the device curve, and P<sub>bg</sub> is the height of the peak above the rigid-floor curve. G is zero when the device curve does not rise above the rigid-floor curve within the band of the mode. A mode is classified as unobservable when its OI is below 27.5 and as observable when its OI is 92.3 or higher.
 
-## 2. Explorer
+## 2. Parameter explorer
 
-Three graphs: the deck, the smartwatch and the smartphone. For the swept parameter you can
+The explorer shows three graphs: the deck, the smartwatch and the smartphone. For the swept parameter, it provides the following functions:
 
-- click a peak on the deck graph to select a mode. It snaps to the nearest maximum and is checked on both devices.
-- pick a deck mode from the buttons and see its shape move in 3D. Stop or play it, and drag to rotate.
-- switch on the gait lines to see which device peaks come from the person.
-- read the observability index of every mode, with captured modes marked on the curves.
-- switch on the rigid-floor curves.
-- change the display smoothing. 0 turns it off. The index is scored at 0.06 Hz.
-- show or hide all curves at once.
+- **Mode selection.** A click on a peak in the deck graph selects a mode. The selection snaps to the nearest maximum, and the mode is checked on both devices.
+- **Mode shapes.** A deck mode selected with the buttons is shown as an animated 3D mode shape. The animation can be stopped or played, and the view can be rotated by dragging.
+- **Gait lines.** When the gait lines are switched on, they indicate which device peaks originate from the person.
+- **Observability index.** The observability index of every mode is reported, and the captured modes are marked on the curves.
+- **Rigid-floor curves.** The rigid-floor curves can be switched on.
+- **Display smoothing.** The smoothing of the displayed curves can be changed, and a value of 0 turns it off. The observability index is scored with a smoothing of 0.06 Hz.
+- **Curve visibility.** All curves can be shown or hidden at once.
 
-## 3. Pages
+## 3. Web pages
 
-| Page | What it shows |
+| Page | Content |
 |---|---|
-| [Explorer, walking](https://covdetbaba.github.io/human-carried-indirect-sensing/explorer-walking.html) | 10 parameters, every pair stored. Spectra, mode selection, mode shapes, gait lines, observability index. |
-| [Explorer, standing](https://covdetbaba.github.io/human-carried-indirect-sensing/explorer-standing.html) | The same for a person standing at mid-span. |
-| [Animations](https://covdetbaba.github.io/human-carried-indirect-sensing/walk-2d.html) | Walking and standing, side view and 3D. |
+| [Explorer, walking](https://covdetbaba.github.io/human-carried-indirect-sensing/explorer-walking.html) | The page covers 10 parameters, with every pair stored. It shows the spectra, the mode selection, the mode shapes, the gait lines and the observability index. |
+| [Explorer, standing](https://covdetbaba.github.io/human-carried-indirect-sensing/explorer-standing.html) | The same content for a person standing at mid-span. |
+| [Animations](https://covdetbaba.github.io/human-carried-indirect-sensing/walk-2d.html) | The walking and standing cases in side view and in 3D. |
 
-## 4. Run it
+## 4. Usage
 
-Linux, macOS or WSL, Python 3.10 or newer.
+Requirements: Linux, macOS or the Windows Subsystem for Linux (WSL), and Python 3.10 or newer.
 
 ```bash
 git clone https://github.com/covdetbaba/human-carried-indirect-sensing.git
@@ -66,15 +66,15 @@ pip install -r requirements.txt
 cd src
 ```
 
-Open the explorer locally. Combinations that are not stored are computed when you ask for them.
+The following command starts the explorer on a local server. Combinations that are not stored are computed on request.
 
 ```bash
 python3 explorer.py --serve
 ```
 
-Then open http://localhost:8770. Add `--standing` for the standing study (port 8771).
+Then open the following address in a web browser: http://localhost:8770. The option `--standing` selects the standing study, which is served on port 8771.
 
-Other commands:
+Further commands are listed below.
 
 ```bash
 python3 explorer.py --rebuild     # rebuild the page from data/
@@ -82,17 +82,17 @@ python3 explorer.py               # run the whole walking study again (long)
 python3 animations.py             # rebuild the animation pages and the GIF
 ```
 
-## 5. Files
+## 5. Repository contents
 
 | File | Role |
 |---|---|
-| `src/human_di.py` | The model: deck, person, coupled solver, ambient test, spectra, gait lines, observability index. Settings are in `CONFIG`. |
-| `src/deck_bench.py` | Runs and caches the ambient test of each deck. |
-| `src/explorer.py` | Parameter levels, the study, the local server. |
-| `src/explorer_page.py` | Writes the explorer page. |
-| `src/animations.py` | Writes the animation pages and the GIF. |
-| `src/sheet_style.py` | Page style. |
-| `data/explorer_walking.json` | 1207 stored walking configurations: curves, deck modes, gait lines, index. |
+| `src/human_di.py` | The model, which comprises the deck, the person, the coupled solver, the ambient vibration test, the spectra, the gait lines and the observability index. The settings are defined in `CONFIG`. |
+| `src/deck_bench.py` | Runs the ambient vibration test of each deck and caches the result. |
+| `src/explorer.py` | Defines the parameter levels, runs the study and provides the local server. |
+| `src/explorer_page.py` | Generates the explorer page. |
+| `src/animations.py` | Generates the animation pages and the animated Graphics Interchange Format (GIF) file. |
+| `src/sheet_style.py` | Defines the page style. |
+| `data/explorer_walking.json` | 1207 stored walking configurations, with their curves, deck modes, gait lines and observability index. |
 | `data/explorer_standing.json` | 1015 stored standing configurations. |
 
 © 2026 Jovdat Babazade and Furkan Lüleci. All rights reserved.

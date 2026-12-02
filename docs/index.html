@@ -1,7 +1,7 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Human-carried indirect sensing</title>
-<meta name="description" content="A person carries a smartwatch and a smartphone across a flexible deck. Simulation pages.">
+<meta name="description" content="A person carries a smartwatch and a smartphone across a flexible deck. Result pages of the coupled person-deck simulation.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet"><style>
 :root{color-scheme:light;--paper:#f4f1ea;--panel:#ffffff;--ink:#1f2a36;--ink2:#5c6670;--rule:#ddd6c8;--soft:#ece7dd;
 --accent:#0e7c86;--hi:#e3f1f2;--blue:var(--accent);--red:#c0392b;--gridline:#e6e2da;
@@ -58,54 +58,54 @@ dl.spec dt{font:600 14px var(--sans);color:var(--ink)}
     <div class="kicker">Simulation code and results</div>
     <h1>Human-carried indirect sensing</h1>
     <p class="authors">Jovdat Babazade and Furkan Lüleci · Louisiana State University</p>
-    <p class="lead">A person carries a smartwatch and a smartphone across a flexible deck. The model solves the person and the deck together and records what the devices measure.</p>
+    <p class="lead">A person carries a smartwatch and a smartphone across a flexible deck. The model solves the person and the deck as one coupled system and records the signals that the devices measure.</p>
   </div>
   <table class="tblock">
     <tr><th>Paper</th><td>Babazade and Lüleci, under review</td></tr>
-    <tr><th>Deck</th><td>OpenSeesPy, simply supported</td></tr>
-    <tr><th>Person</th><td>15 DOF, walking or standing</td></tr>
-    <tr><th>Devices</th><td>triaxial, wrist and hip</td></tr>
+    <tr><th>Deck</th><td>OpenSeesPy model, simply supported</td></tr>
+    <tr><th>Person</th><td>15 degrees of freedom, walking or standing</td></tr>
+    <tr><th>Devices</th><td>Triaxial, on the wrists and hips</td></tr>
     <tr><th>Authors</th><td>J. Babazade and F. Lüleci, LSU</td></tr>
   </table>
 </header>
 
-<div class="fig"><span class="tag">One crossing of the deck</span><img src="assets/crossing.gif" alt="A person walks across the deck. Below, the vertical acceleration of the left wrist and left hip devices."></div>
+<div class="fig"><span class="tag">One crossing of the deck</span><img src="assets/crossing.gif" alt="Simulated crossing of the deck by a walking person. The lower panel shows the vertical acceleration measured by the left-wrist and left-hip devices."></div>
 
 <section>
   <h2><span class="num">1</span>Parameter explorer</h2>
-  <p class="hint">Ten parameters, every pair already simulated. Sweep one and compare the deck with the two devices. Click a deck peak to see its mode shape and whether each device found it. Gait lines and the observability index of every mode are shown with it.</p>
+  <p class="hint">The explorer covers 10 parameters, and every pair has been simulated in advance. One parameter is swept at a time, and the deck is compared with the two devices. A click on a deck peak shows its mode shape and whether each device detected it. The explorer also shows the gait lines and the observability index of every mode.</p>
   <div class="sheets">
-    <a href="explorer-walking.html"><span class="no">Explorer</span><b>Walking person</b><span>20 crossings per configuration. 1207 stored.</span></a>
-    <a href="explorer-standing.html"><span class="no">Explorer</span><b>Standing person</b><span>20 records of 60 s at mid-span. 1015 stored.</span></a>
+    <a href="explorer-walking.html"><span class="no">Explorer</span><b>Walking person</b><span>20 crossings per configuration. 1207 configurations stored.</span></a>
+    <a href="explorer-standing.html"><span class="no">Explorer</span><b>Standing person</b><span>20 records of 60 s at mid-span. 1015 configurations stored.</span></a>
   </div>
 </section>
 
 <section>
   <h2><span class="num">2</span>Animations</h2>
-  <p class="hint">The baseline deck. Deck motion is exaggerated, the person is to scale.</p>
+  <p class="hint">The animations show the baseline deck. The deck motion is exaggerated, and the person is drawn to scale.</p>
   <div class="sheets">
-    <a href="walk-2d.html"><span class="no">Animation</span><b>Walking, side view</b><span>One crossing at 1.5 m/s.</span></a>
+    <a href="walk-2d.html"><span class="no">Animation</span><b>Walking, side view</b><span>One crossing at a walking speed of 1.5 m/s.</span></a>
     <a href="walk-3d.html"><span class="no">Animation</span><b>Walking, 3D</b><span>The same crossing in 3D.</span></a>
-    <a href="stand-2d.html"><span class="no">Animation</span><b>Standing, side view</b><span>Standing at mid-span.</span></a>
+    <a href="stand-2d.html"><span class="no">Animation</span><b>Standing, side view</b><span>A person standing at mid-span.</span></a>
     <a href="stand-3d.html"><span class="no">Animation</span><b>Standing, 3D</b><span>The same record in 3D.</span></a>
   </div>
 </section>
 
 <section>
-  <h2><span class="num">3</span>The model</h2>
+  <h2><span class="num">3</span>Model description</h2>
   <dl class="spec">
-    <dt>Deck</dt><dd>Any flexible deck a person walks on: a floor slab, a footbridge, a walkway. Baseline is a 14 m concrete slab, 3 m wide, 0.2 m thick.</dd>
-    <dt>Person</dt><dd>Five masses in three directions. Walking force, step timing and arm swing are included.</dd>
-    <dt>Coupling</dt><dd>Person and deck are solved together in every time step.</dd>
-    <dt>Devices</dt><dd>A watch on each wrist and a phone on each hip, with sensor noise.</dd>
-    <dt>Excitation</dt><dd>Three ambient shakers on the deck, plus the person.</dd>
+    <dt>Deck</dt><dd>The structure is any flexible deck on which a person walks, such as a floor slab, a footbridge or a walkway. The baseline deck is a concrete slab with a span of 14 m, a width of 3 m and a thickness of 0.2 m.</dd>
+    <dt>Person</dt><dd>The body is represented by five lumped masses. Each mass moves in three directions. The walking model includes the step force, the step timing and the arm swing.</dd>
+    <dt>Coupling</dt><dd>The person and the deck are solved together at every time step.</dd>
+    <dt>Devices</dt><dd>A smartwatch is worn on each wrist and a smartphone is carried on each hip. All devices include sensor noise.</dd>
+    <dt>Excitation</dt><dd>The deck is excited by three ambient shakers and by the person.</dd>
   </dl>
 </section>
 
 <section>
-  <h2><span class="num">4</span>Code</h2>
-  <p class="hint">Source, data and run instructions: <a href="https://github.com/covdetbaba/human-carried-indirect-sensing">github.com/covdetbaba/human-carried-indirect-sensing</a></p>
+  <h2><span class="num">4</span>Source code</h2>
+  <p class="hint">The source code, the data and the usage instructions are available in the repository <a href="https://github.com/covdetbaba/human-carried-indirect-sensing">github.com/covdetbaba/human-carried-indirect-sensing</a>.</p>
 </section>
 
-<footer class="foot">© 2026 Jovdat Babazade and Furkan Lüleci. All rights reserved. Free to run and study with credit to the authors.</footer>
+<footer class="foot">© 2026 Jovdat Babazade and Furkan Lüleci. All rights reserved. This work may be run and studied free of charge, provided that credit is given to the authors.</footer>
 </div></body></html>

@@ -69,11 +69,11 @@ dl.spec dt{font:600 14px var(--sans);color:var(--ink)}
   </table>
 </header>
 
-<div class="fig"><span class="tag">One crossing of the deck</span><img src="assets/crossing.gif" alt="Simulated crossing of the deck by a walking person. The lower panel shows the vertical acceleration measured by the left-wrist and left-hip devices."></div>
+<div class="fig"><span class="tag">One crossing of the deck</span><img src="assets/crossing.gif" alt="Simulated crossing of the deck by a walking person. The lower panel shows the simulated vertical acceleration at the left-wrist and left-hip devices, without sensor noise."></div>
 
 <section>
   <h2><span class="num">1</span>Parameter explorer</h2>
-  <p class="hint">The explorer covers 10 parameters, and every pair has been simulated in advance. One parameter is swept at a time, and the deck is compared with the two devices. A click on a deck peak shows its mode shape and whether each device detected it. The explorer also shows the gait lines and the observability index of every mode.</p>
+  <p class="hint">The walking explorer covers 10 parameters and the standing explorer covers 9, because the walking speed does not apply to a standing person. Every pair has been simulated in advance. One parameter is swept at a time, and the deck is compared with the two devices. A click on a deck peak shows its mode shape and whether each device detected it. Both explorers also show the spectral lines of the person and the observability index of each deck mode that the ambient vibration test of the deck resolves.</p>
   <div class="sheets">
     <a href="explorer-walking.html"><span class="no">Explorer</span><b>Walking person</b><span>20 crossings per configuration. 1207 configurations stored.</span></a>
     <a href="explorer-standing.html"><span class="no">Explorer</span><b>Standing person</b><span>20 records of 60 s at mid-span. 1015 configurations stored.</span></a>
@@ -82,7 +82,7 @@ dl.spec dt{font:600 14px var(--sans);color:var(--ink)}
 
 <section>
   <h2><span class="num">2</span>Animations</h2>
-  <p class="hint">The animations show the baseline deck. The deck motion is exaggerated, and the person is drawn to scale.</p>
+  <p class="hint">The animations show the baseline deck. The deck motion is drawn 18 times larger and the vertical dynamic displacement of the body masses 6 times larger. The dimensions of the person are drawn to scale.</p>
   <div class="sheets">
     <a href="walk-2d.html"><span class="no">Animation</span><b>Walking, side view</b><span>One crossing at a walking speed of 1.5 m/s.</span></a>
     <a href="walk-3d.html"><span class="no">Animation</span><b>Walking, 3D</b><span>The same crossing in 3D.</span></a>
@@ -94,7 +94,7 @@ dl.spec dt{font:600 14px var(--sans);color:var(--ink)}
 <section>
   <h2><span class="num">3</span>Model description</h2>
   <dl class="spec">
-    <dt>Deck</dt><dd>The structure is any flexible deck on which a person walks, such as a floor slab, a footbridge or a walkway. The baseline deck is a concrete slab with a span of 14 m, a width of 3 m and a thickness of 0.2 m.</dd>
+    <dt>Deck</dt><dd>The structure is any flexible deck on which a person walks or stands, such as a floor slab, a footbridge or a walkway. The baseline deck is a concrete slab with a span of 14 m, a nominal width of 3 m and a nominal thickness of 0.2 m. The nominal section sets the mass per unit length. The second moment of area for vertical bending is set to 2.43 × 10⁻³ m⁴, which is 21 % above that of the nominal section. The section properties are therefore computed from a rectangle of equal area, 2.72 m wide and 0.22 m thick.</dd>
     <dt>Person</dt><dd>The body is represented by five lumped masses. Each mass moves in three directions. The walking model includes the step force, the step timing and the arm swing.</dd>
     <dt>Coupling</dt><dd>The person and the deck are solved together at every time step.</dd>
     <dt>Devices</dt><dd>A smartwatch is worn on each wrist and a smartphone is carried on each hip. All devices include sensor noise.</dd>

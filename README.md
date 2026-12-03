@@ -6,7 +6,7 @@ Contributors: [@covdetbaba](https://github.com/covdetbaba) (Jovdat Babazade) · 
 
 A person carries a smartwatch and a smartphone across a flexible deck. This code simulates the person and the deck as one coupled system and records the signals that the devices measure.
 
-![Simulated crossing of the deck by a walking person. The lower panel shows the vertical acceleration measured by the left-wrist and left-hip devices.](media/crossing.gif)
+![Simulated crossing of the deck by a walking person. The lower panel shows the simulated vertical acceleration at the left-wrist and left-hip devices, without sensor noise.](media/crossing.gif)
 
 | | |
 |---|---|
@@ -15,7 +15,7 @@ A person carries a smartwatch and a smartphone across a flexible deck. This code
 
 ## 1. Model description
 
-**Deck.** The structure is any flexible deck on which a person walks or stands, such as a floor slab, a footbridge or a walkway. The deck is a simply supported model in OpenSeesPy. The baseline deck is a concrete slab with a span of 14 m, a width of 3 m and a thickness of 0.2 m.
+**Deck.** The structure is any flexible deck on which a person walks or stands, such as a floor slab, a footbridge or a walkway. The deck is a simply supported model in OpenSeesPy. The baseline deck is a concrete slab with a span of 14 m, a nominal width of 3 m and a nominal thickness of 0.2 m. The nominal section gives a cross-sectional area of 0.6 m², which sets the mass per unit length. The second moment of area for vertical bending is set to 2.43 × 10⁻³ m⁴, which is 21 % above the 2.0 × 10⁻³ m⁴ of the nominal section. The code therefore computes the section properties from a rectangle of equal area that is 2.72 m wide and 0.22 m thick. These properties are the second moments of area for vertical and lateral bending, the torsion constant and the polar second moment of area.
 
 **Person.** The body is represented by five lumped masses (two hips, the torso and two wrists). Each mass moves in three directions, which gives 15 degrees of freedom (DOF) in total. The walking model includes the step force, the step timing and the arm swing. The person can also stand still at mid-span.
 
@@ -25,15 +25,15 @@ A person carries a smartwatch and a smartphone across a flexible deck. This code
 
 **Excitation.** The deck is excited by three ambient shakers and by the person.
 
-**Output.** For each configuration, the code returns the deck spectrum under the shaker excitation alone and the spectrum of each device over 20 records. The same walk on a rigid floor is retained for comparison.
+**Output.** For each configuration, the code returns the deck spectrum under the shaker excitation alone and one spectrum for each device type over 20 records. Each device spectrum is the first singular value of the triaxial cross-spectral density matrix averaged over the records. The smartwatch spectrum is the mean of the left-wrist and right-wrist spectra, and the smartphone spectrum is the mean of the left-hip and right-hip spectra. The same records on a rigid floor are retained for comparison.
 
-**Spectral lines of the person.** The gait comb, the arm swing, the body modes and the crossing rate are listed for every record. A peak in a device spectrum can therefore be distinguished from a deck mode.
+**Spectral lines of the person.** The gait comb, the arm swing, the body modes and the crossing rate are listed once for each configuration. A peak in a device spectrum can therefore be distinguished from a deck mode. The gait comb, the arm swing and the crossing rate are computed from the nominal walking speed and cadence of the configuration, whereas the speed of each record after the first varies at random by up to ±13 %. For a standing configuration, only the body modes are listed.
 
-**Observability index.** Each deck mode is scored on each device with the observability index (OI):
+**Observability index.** A deck mode is scored only when the ambient vibration test of the deck resolves it as a spectral peak with a prominence of at least 2 dB that does not coincide with a shaker line. Each such mode is scored on the smartwatch spectrum and on the smartphone spectrum with the observability index (OI):
 
 OI = 100 · G · (F · P<sub>own</sub> · P<sub>bg</sub>)<sup>1/3</sup>
 
-In this expression, F is the frequency agreement with the deck mode. P<sub>own</sub> is the prominence of the peak on the device curve, and P<sub>bg</sub> is the height of the peak above the rigid-floor curve. G is zero when the device curve does not rise above the rigid-floor curve within the band of the mode. A mode is classified as unobservable when its OI is below 27.5 and as observable when its OI is 92.3 or higher.
+In this expression, F is the frequency agreement with the deck mode. P<sub>own</sub> is the prominence of the peak on the device curve, and P<sub>bg</sub> is the height of the peak above the rigid-floor curve. G is one when the area under the device curve within the half-power band of the deck mode exceeds the area under the rigid-floor curve in the same band, and zero otherwise. A mode is classified as unobservable when its OI is below 27.5 and as observable when its OI is 92.3 or higher.
 
 ## 2. Parameter explorer
 
@@ -42,9 +42,9 @@ The explorer shows three graphs: the deck, the smartwatch and the smartphone. Fo
 - **Mode selection.** A click on a peak in the deck graph selects a mode. The selection snaps to the nearest maximum, and the mode is checked on both devices.
 - **Mode shapes.** A deck mode selected with the buttons is shown as an animated 3D mode shape. The animation can be stopped or played, and the view can be rotated by dragging.
 - **Gait lines.** When the gait lines are switched on, they indicate which device peaks originate from the person.
-- **Observability index.** The observability index of every mode is reported, and the captured modes are marked on the curves.
+- **Observability index.** The observability index of every scored deck mode is reported, and the captured modes are marked on the curves.
 - **Rigid-floor curves.** The rigid-floor curves can be switched on.
-- **Display smoothing.** The smoothing of the displayed curves can be changed, and a value of 0 turns it off. The observability index is scored with a smoothing of 0.06 Hz.
+- **Display smoothing.** An additional Gaussian smoothing of the displayed curves can be set, with a standard deviation between 0 and 0.5 Hz. A value of 0 turns this additional smoothing off. The stored curves already carry a Gaussian smoothing with a standard deviation of 0.05 Hz, which remains in place. The observability index is scored on the stored curves after a further Gaussian smoothing with a standard deviation of 0.06 Hz. This value is also the initial display setting.
 - **Curve visibility.** All curves can be shown or hidden at once.
 
 ## 3. Web pages
@@ -52,7 +52,7 @@ The explorer shows three graphs: the deck, the smartwatch and the smartphone. Fo
 | Page | Content |
 |---|---|
 | [Explorer, walking](https://covdetbaba.github.io/human-carried-indirect-sensing/explorer-walking.html) | The page covers 10 parameters, with every pair stored. It shows the spectra, the mode selection, the mode shapes, the gait lines and the observability index. |
-| [Explorer, standing](https://covdetbaba.github.io/human-carried-indirect-sensing/explorer-standing.html) | The same content for a person standing at mid-span. |
+| [Explorer, standing](https://covdetbaba.github.io/human-carried-indirect-sensing/explorer-standing.html) | The same content for a person standing at mid-span, with two differences. The page covers 9 parameters, because the walking speed does not apply, and every pair is stored. The lines of the person are the body modes only. |
 | [Animations](https://covdetbaba.github.io/human-carried-indirect-sensing/walk-2d.html) | The walking and standing cases in side view and in 3D. |
 
 ## 4. Usage

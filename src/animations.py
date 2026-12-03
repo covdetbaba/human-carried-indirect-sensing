@@ -235,7 +235,7 @@ def write_anim_page(fname, fig, frame_ms, times, title, lead, note, three, sheet
 <script>{get_plotlyjs()}</script></head><body><div class="sheet">
 <header class="head"><div><div class="kicker">Animation</div><h1>{title}</h1>
 <p class="lead">{lead}</p></div>
-<table class="tblock"><tr><th>Deck</th><td>14 m span, 3 m wide, 0.2 m slab</td></tr>
+<table class="tblock"><tr><th>Deck</th><td>14 m span, nominal 3 m by 0.2 m slab, I = 2.43 × 10⁻³ m⁴</td></tr>
 <tr><th>Person</th><td>75 kg, 1.75 m, 15 DOF</td></tr><tr><th>Devices</th><td>watch on both wrists, phone on both hips</td></tr>
 <tr><th>Authors</th><td>J. Babazade and F. Lüleci</td></tr></table></header>
 <nav class="nav"><a href="index.html">Index</a>{nav}</nav>
@@ -359,15 +359,19 @@ def main():
         fig, ms, tt = figure_2d(res)
         write_anim_page(f"{stem}-2d.html", fig, ms, tt, title2, lead,
                         ("A 10 s window of the 60 s record. " if stand else "")
-                        + "Deck motion is drawn %g times larger. The person is "
-                        "to scale. Squares are the devices. Arrows are the three "
-                        "shakers, resting on the deck and loading it all the time." %
+                        + "Deck motion is drawn %g times larger and the vertical "
+                        "dynamic displacement of the body masses 6 times larger. "
+                        "The person is drawn at about true size. Squares "
+                        "are the devices. Arrows are the three shakers, resting on "
+                        "the deck and loading it all the time." %
                         res["cfg"]["anim_disp_scale"], False, "06" if stand else "04")
         fig, ms, tt = hv.figure_3d(res)
         write_anim_page(f"{stem}-3d.html", fig, ms, tt, title3, lead,
                         ("A 10 s window of the 60 s record. " if stand else "")
                         + "Drag to rotate, scroll to zoom. Deck motion is drawn "
-                        "%g times larger. Arrows mark the three shakers." %
+                        "%g times larger and the vertical dynamic displacement of "
+                        "the body masses 6 times larger. Arrows mark the three "
+                        "shakers." %
                         res["cfg"]["anim_disp_scale"],
                         True, "07" if stand else "05")
         if not stand:

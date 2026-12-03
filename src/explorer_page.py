@@ -471,7 +471,7 @@ BODY = """
 <section>
   <h2><span class="num">5</span>Observability</h2>
   <div class="eq">OI = 100 · G · (F · P<sub>own</sub> · P<sub>bg</sub>)<sup>1/3</sup> &nbsp; per mode and device. &nbsp; Unobservable below __T1__, observable from __T2__. Scored at σ = __SIG__ Hz.</div>
-  <p class="hint">F is frequency agreement with the deck mode. P<sub>own</sub> is the peak's prominence on the device curve. P<sub>bg</sub> is its height over the rigid-floor curve. G is zero when the device curve does not rise above the rigid floor in the mode's band. A device's OI is the mean over the deck modes.</p>
+  <p class="hint">F is frequency agreement with the deck mode. P<sub>own</sub> is the peak's prominence on the device curve. P<sub>bg</sub> is its height over the rigid-floor curve. G is one when the area under the device curve within the half-power band of the deck mode exceeds the area under the rigid-floor curve in the same band, and zero otherwise. A device's OI is the mean over the deck modes. Modes that share one reference peak and one band are counted once in this mean.</p>
   <div class="two">
     <div class="scroll"><table class="t" id="obs1"></table></div>
     <div><div class="scroll"><table class="t" id="obs2"></table></div><p class="hint" id="obs2cap"></p></div>

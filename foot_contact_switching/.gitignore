@@ -1,0 +1,8 @@
+out/
+out2/
+work/*.pkl
+work/*.npz
+figures/*.png
+figures/*.pdf
+*.so
+__pycache__/

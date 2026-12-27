@@ -1,0 +1,3086 @@
+{
+ "deck_zeta|0|walk|switch|wrist": {
+  "level": 0.002,
+  "di": [
+   99.4,
+   0.14
+  ],
+  "det": 100.0
+ },
+ "deck_zeta|0|walk|switch|hip": {
+  "level": 0.002,
+  "di": [
+   94.11,
+   2.29
+  ],
+  "det": 100.0
+ },
+ "deck_zeta|0|walk|switch|torso": {
+  "level": 0.002,
+  "di": [
+   98.82,
+   1.76
+  ],
+  "det": 100.0
+ },
+ "deck_zeta|0|walk|switch|hipM": {
+  "level": 0.002,
+  "di": [
+   98.83,
+   1.77
+  ],
+  "det": 100.0
+ },
+ "deck_zeta|0|walk|mean|wrist": {
+  "level": 0.002,
+  "di": [
+   99.6,
+   0.1
+  ],
+  "det": 100.0
+ },
+ "deck_zeta|0|walk|mean|hip": {
+  "level": 0.002,
+  "di": [
+   99.36,
+   0.13
+  ],
+  "det": 100.0
+ },
+ "deck_zeta|0|stand|switch|wrist": {
+  "level": 0.002,
+  "di": [
+   69.89,
+   4.5
+  ],
+  "det": 66.7
+ },
+ "deck_zeta|0|stand|switch|hip": {
+  "level": 0.002,
+  "di": [
+   69.98,
+   4.61
+  ],
+  "det": 66.7
+ },
+ "deck_zeta|0|stand|switch|torso": {
+  "level": 0.002,
+  "di": [
+   70.1,
+   4.65
+  ],
+  "det": 66.7
+ },
+ "deck_zeta|0|stand|switch|hipM": {
+  "level": 0.002,
+  "di": [
+   69.96,
+   4.59
+  ],
+  "det": 66.7
+ },
+ "deck_zeta|1|walk|switch|wrist": {
+  "level": 0.01,
+  "di": [
+   97.74,
+   0.82
+  ],
+  "det": 100.0
+ },
+ "deck_zeta|1|walk|switch|hip": {
+  "level": 0.01,
+  "di": [
+   88.77,
+   2.1
+  ],
+  "det": 100.0
+ },
+ "deck_zeta|1|walk|switch|torso": {
+  "level": 0.01,
+  "di": [
+   97.83,
+   0.71
+  ],
+  "det": 100.0
+ },
+ "deck_zeta|1|walk|switch|hipM": {
+  "level": 0.01,
+  "di": [
+   97.91,
+   0.64
+  ],
+  "det": 100.0
+ },
+ "deck_zeta|1|walk|mean|wrist": {
+  "level": 0.01,
+  "di": [
+   98.15,
+   0.65
+  ],
+  "det": 100.0
+ },
+ "deck_zeta|1|walk|mean|hip": {
+  "level": 0.01,
+  "di": [
+   98.1,
+   0.57
+  ],
+  "det": 100.0
+ },
+ "deck_zeta|1|stand|switch|wrist": {
+  "level": 0.01,
+  "di": [
+   69.19,
+   7.87
+  ],
+  "det": 66.7
+ },
+ "deck_zeta|1|stand|switch|hip": {
+  "level": 0.01,
+  "di": [
+   70.29,
+   7.05
+  ],
+  "det": 66.7
+ },
+ "deck_zeta|1|stand|switch|torso": {
+  "level": 0.01,
+  "di": [
+   70.78,
+   7.49
+  ],
+  "det": 66.7
+ },
+ "deck_zeta|1|stand|switch|hipM": {
+  "level": 0.01,
+  "di": [
+   70.51,
+   7.11
+  ],
+  "det": 66.7
+ },
+ "deck_zeta|2|walk|switch|wrist": {
+  "level": 0.02,
+  "di": [
+   93.03,
+   4.34
+  ],
+  "det": 93.3
+ },
+ "deck_zeta|2|walk|switch|hip": {
+  "level": 0.02,
+  "di": [
+   66.98,
+   14.27
+  ],
+  "det": 46.7
+ },
+ "deck_zeta|2|walk|switch|torso": {
+  "level": 0.02,
+  "di": [
+   93.36,
+   4.22
+  ],
+  "det": 93.3
+ },
+ "deck_zeta|2|walk|switch|hipM": {
+  "level": 0.02,
+  "di": [
+   89.61,
+   10.28
+  ],
+  "det": 86.7
+ },
+ "deck_zeta|2|walk|mean|wrist": {
+  "level": 0.02,
+  "di": [
+   93.67,
+   4.4
+  ],
+  "det": 93.3
+ },
+ "deck_zeta|2|walk|mean|hip": {
+  "level": 0.02,
+  "di": [
+   89.73,
+   11.09
+  ],
+  "det": 86.7
+ },
+ "deck_zeta|2|stand|switch|wrist": {
+  "level": 0.02,
+  "di": [
+   71.39,
+   6.72
+  ],
+  "det": 73.3
+ },
+ "deck_zeta|2|stand|switch|hip": {
+  "level": 0.02,
+  "di": [
+   68.34,
+   6.26
+  ],
+  "det": 66.7
+ },
+ "deck_zeta|2|stand|switch|torso": {
+  "level": 0.02,
+  "di": [
+   67.6,
+   4.94
+  ],
+  "det": 66.7
+ },
+ "deck_zeta|2|stand|switch|hipM": {
+  "level": 0.02,
+  "di": [
+   68.62,
+   6.61
+  ],
+  "det": 66.7
+ },
+ "deck_zeta|3|walk|switch|wrist": {
+  "level": 0.03,
+  "di": [
+   83.07,
+   12.85
+  ],
+  "det": 86.7
+ },
+ "deck_zeta|3|walk|switch|hip": {
+  "level": 0.03,
+  "di": [
+   68.39,
+   13.39
+  ],
+  "det": 46.7
+ },
+ "deck_zeta|3|walk|switch|torso": {
+  "level": 0.03,
+  "di": [
+   83.5,
+   13.44
+  ],
+  "det": 86.7
+ },
+ "deck_zeta|3|walk|switch|hipM": {
+  "level": 0.03,
+  "di": [
+   83.85,
+   13.4
+  ],
+  "det": 86.7
+ },
+ "deck_zeta|3|walk|mean|wrist": {
+  "level": 0.03,
+  "di": [
+   82.69,
+   13.26
+  ],
+  "det": 80.0
+ },
+ "deck_zeta|3|walk|mean|hip": {
+  "level": 0.03,
+  "di": [
+   83.57,
+   13.5
+  ],
+  "det": 80.0
+ },
+ "deck_zeta|3|stand|switch|wrist": {
+  "level": 0.03,
+  "di": [
+   63.5,
+   7.78
+  ],
+  "det": 66.7
+ },
+ "deck_zeta|3|stand|switch|hip": {
+  "level": 0.03,
+  "di": [
+   63.62,
+   12.67
+  ],
+  "det": 66.7
+ },
+ "deck_zeta|3|stand|switch|torso": {
+  "level": 0.03,
+  "di": [
+   62.31,
+   10.72
+  ],
+  "det": 66.7
+ },
+ "deck_zeta|3|stand|switch|hipM": {
+  "level": 0.03,
+  "di": [
+   63.56,
+   12.84
+  ],
+  "det": 66.7
+ },
+ "deck_zeta|4|walk|switch|wrist": {
+  "level": 0.06,
+  "di": [
+   79.17,
+   11.94
+  ],
+  "det": 70.0
+ },
+ "deck_zeta|4|walk|switch|hip": {
+  "level": 0.06,
+  "di": [
+   51.04,
+   17.59
+  ],
+  "det": 30.0
+ },
+ "deck_zeta|4|walk|switch|torso": {
+  "level": 0.06,
+  "di": [
+   78.1,
+   12.21
+  ],
+  "det": 70.0
+ },
+ "deck_zeta|4|walk|switch|hipM": {
+  "level": 0.06,
+  "di": [
+   72.79,
+   10.16
+  ],
+  "det": 50.0
+ },
+ "deck_zeta|4|walk|mean|wrist": {
+  "level": 0.06,
+  "di": [
+   78.14,
+   10.08
+  ],
+  "det": 60.0
+ },
+ "deck_zeta|4|walk|mean|hip": {
+  "level": 0.06,
+  "di": [
+   73.4,
+   10.86
+  ],
+  "det": 40.0
+ },
+ "deck_zeta|4|stand|switch|wrist": {
+  "level": 0.06,
+  "di": [
+   51.06,
+   10.01
+  ],
+  "det": 50.0
+ },
+ "deck_zeta|4|stand|switch|hip": {
+  "level": 0.06,
+  "di": [
+   43.07,
+   17.65
+  ],
+  "det": 40.0
+ },
+ "deck_zeta|4|stand|switch|torso": {
+  "level": 0.06,
+  "di": [
+   50.26,
+   9.2
+  ],
+  "det": 50.0
+ },
+ "deck_zeta|4|stand|switch|hipM": {
+  "level": 0.06,
+  "di": [
+   46.03,
+   10.69
+  ],
+  "det": 50.0
+ },
+ "bench_force_amps|0|walk|switch|wrist": {
+  "level": 10.0,
+  "di": [
+   32.38,
+   16.46
+  ],
+  "det": 6.7
+ },
+ "bench_force_amps|0|walk|switch|hip": {
+  "level": 10.0,
+  "di": [
+   35.0,
+   19.2
+  ],
+  "det": 6.7
+ },
+ "bench_force_amps|0|walk|switch|torso": {
+  "level": 10.0,
+  "di": [
+   20.8,
+   15.24
+  ],
+  "det": 6.7
+ },
+ "bench_force_amps|0|walk|switch|hipM": {
+  "level": 10.0,
+  "di": [
+   31.93,
+   14.9
+  ],
+  "det": 0.0
+ },
+ "bench_force_amps|0|walk|mean|wrist": {
+  "level": 10.0,
+  "di": [
+   54.34,
+   12.4
+  ],
+  "det": 33.3
+ },
+ "bench_force_amps|0|walk|mean|hip": {
+  "level": 10.0,
+  "di": [
+   47.61,
+   12.36
+  ],
+  "det": 6.7
+ },
+ "bench_force_amps|0|stand|switch|wrist": {
+  "level": 10.0,
+  "di": [
+   59.3,
+   2.67
+  ],
+  "det": 66.7
+ },
+ "bench_force_amps|0|stand|switch|hip": {
+  "level": 10.0,
+  "di": [
+   56.68,
+   4.6
+  ],
+  "det": 66.7
+ },
+ "bench_force_amps|0|stand|switch|torso": {
+  "level": 10.0,
+  "di": [
+   52.31,
+   4.42
+  ],
+  "det": 66.7
+ },
+ "bench_force_amps|0|stand|switch|hipM": {
+  "level": 10.0,
+  "di": [
+   61.3,
+   6.75
+  ],
+  "det": 66.7
+ },
+ "bench_force_amps|1|walk|switch|wrist": {
+  "level": 30.0,
+  "di": [
+   39.76,
+   21.45
+  ],
+  "det": 20.0
+ },
+ "bench_force_amps|1|walk|switch|hip": {
+  "level": 30.0,
+  "di": [
+   32.07,
+   20.23
+  ],
+  "det": 6.7
+ },
+ "bench_force_amps|1|walk|switch|torso": {
+  "level": 30.0,
+  "di": [
+   37.39,
+   19.83
+  ],
+  "det": 13.3
+ },
+ "bench_force_amps|1|walk|switch|hipM": {
+  "level": 30.0,
+  "di": [
+   40.17,
+   28.48
+  ],
+  "det": 33.3
+ },
+ "bench_force_amps|1|walk|mean|wrist": {
+  "level": 30.0,
+  "di": [
+   76.86,
+   14.73
+  ],
+  "det": 66.7
+ },
+ "bench_force_amps|1|walk|mean|hip": {
+  "level": 30.0,
+  "di": [
+   72.6,
+   16.68
+  ],
+  "det": 60.0
+ },
+ "bench_force_amps|1|stand|switch|wrist": {
+  "level": 30.0,
+  "di": [
+   68.85,
+   5.53
+  ],
+  "det": 66.7
+ },
+ "bench_force_amps|1|stand|switch|hip": {
+  "level": 30.0,
+  "di": [
+   62.34,
+   3.62
+  ],
+  "det": 66.7
+ },
+ "bench_force_amps|1|stand|switch|torso": {
+  "level": 30.0,
+  "di": [
+   60.18,
+   3.05
+  ],
+  "det": 66.7
+ },
+ "bench_force_amps|1|stand|switch|hipM": {
+  "level": 30.0,
+  "di": [
+   63.16,
+   4.39
+  ],
+  "det": 66.7
+ },
+ "bench_force_amps|2|walk|switch|wrist": {
+  "level": 60.0,
+  "di": [
+   59.48,
+   21.48
+  ],
+  "det": 53.3
+ },
+ "bench_force_amps|2|walk|switch|hip": {
+  "level": 60.0,
+  "di": [
+   46.15,
+   28.62
+  ],
+  "det": 13.3
+ },
+ "bench_force_amps|2|walk|switch|torso": {
+  "level": 60.0,
+  "di": [
+   58.78,
+   23.71
+  ],
+  "det": 26.7
+ },
+ "bench_force_amps|2|walk|switch|hipM": {
+  "level": 60.0,
+  "di": [
+   59.57,
+   26.93
+  ],
+  "det": 46.7
+ },
+ "bench_force_amps|2|walk|mean|wrist": {
+  "level": 60.0,
+  "di": [
+   90.1,
+   2.46
+  ],
+  "det": 100.0
+ },
+ "bench_force_amps|2|walk|mean|hip": {
+  "level": 60.0,
+  "di": [
+   87.98,
+   4.52
+  ],
+  "det": 93.3
+ },
+ "bench_force_amps|2|stand|switch|wrist": {
+  "level": 60.0,
+  "di": [
+   68.61,
+   7.95
+  ],
+  "det": 66.7
+ },
+ "bench_force_amps|2|stand|switch|hip": {
+  "level": 60.0,
+  "di": [
+   63.71,
+   3.04
+  ],
+  "det": 66.7
+ },
+ "bench_force_amps|2|stand|switch|torso": {
+  "level": 60.0,
+  "di": [
+   63.48,
+   3.29
+  ],
+  "det": 66.7
+ },
+ "bench_force_amps|2|stand|switch|hipM": {
+  "level": 60.0,
+  "di": [
+   64.22,
+   4.04
+  ],
+  "det": 66.7
+ },
+ "bench_force_amps|3|walk|switch|wrist": {
+  "level": 90.0,
+  "di": [
+   78.81,
+   15.36
+  ],
+  "det": 80.0
+ },
+ "bench_force_amps|3|walk|switch|hip": {
+  "level": 90.0,
+  "di": [
+   62.22,
+   17.62
+  ],
+  "det": 26.7
+ },
+ "bench_force_amps|3|walk|switch|torso": {
+  "level": 90.0,
+  "di": [
+   71.1,
+   14.5
+  ],
+  "det": 66.7
+ },
+ "bench_force_amps|3|walk|switch|hipM": {
+  "level": 90.0,
+  "di": [
+   74.55,
+   21.69
+  ],
+  "det": 66.7
+ },
+ "bench_force_amps|3|walk|mean|wrist": {
+  "level": 90.0,
+  "di": [
+   92.09,
+   2.61
+  ],
+  "det": 100.0
+ },
+ "bench_force_amps|3|walk|mean|hip": {
+  "level": 90.0,
+  "di": [
+   87.3,
+   9.97
+  ],
+  "det": 86.7
+ },
+ "bench_force_amps|3|stand|switch|wrist": {
+  "level": 90.0,
+  "di": [
+   67.97,
+   7.55
+  ],
+  "det": 66.7
+ },
+ "bench_force_amps|3|stand|switch|hip": {
+  "level": 90.0,
+  "di": [
+   64.83,
+   3.97
+  ],
+  "det": 66.7
+ },
+ "bench_force_amps|3|stand|switch|torso": {
+  "level": 90.0,
+  "di": [
+   64.23,
+   4.53
+  ],
+  "det": 66.7
+ },
+ "bench_force_amps|3|stand|switch|hipM": {
+  "level": 90.0,
+  "di": [
+   66.17,
+   3.44
+  ],
+  "det": 66.7
+ },
+ "bench_force_amps|4|walk|switch|wrist": {
+  "level": 120.0,
+  "di": [
+   86.64,
+   13.58
+  ],
+  "det": 93.3
+ },
+ "bench_force_amps|4|walk|switch|hip": {
+  "level": 120.0,
+  "di": [
+   65.18,
+   16.32
+  ],
+  "det": 46.7
+ },
+ "bench_force_amps|4|walk|switch|torso": {
+  "level": 120.0,
+  "di": [
+   84.26,
+   14.16
+  ],
+  "det": 93.3
+ },
+ "bench_force_amps|4|walk|switch|hipM": {
+  "level": 120.0,
+  "di": [
+   81.89,
+   26.66
+  ],
+  "det": 80.0
+ },
+ "bench_force_amps|4|walk|mean|wrist": {
+  "level": 120.0,
+  "di": [
+   93.03,
+   2.62
+  ],
+  "det": 100.0
+ },
+ "bench_force_amps|4|walk|mean|hip": {
+  "level": 120.0,
+  "di": [
+   88.44,
+   9.98
+  ],
+  "det": 86.7
+ },
+ "bench_force_amps|4|stand|switch|wrist": {
+  "level": 120.0,
+  "di": [
+   68.89,
+   7.29
+  ],
+  "det": 66.7
+ },
+ "bench_force_amps|4|stand|switch|hip": {
+  "level": 120.0,
+  "di": [
+   66.96,
+   4.13
+  ],
+  "det": 66.7
+ },
+ "bench_force_amps|4|stand|switch|torso": {
+  "level": 120.0,
+  "di": [
+   65.76,
+   3.08
+  ],
+  "det": 66.7
+ },
+ "bench_force_amps|4|stand|switch|hipM": {
+  "level": 120.0,
+  "di": [
+   67.1,
+   4.28
+  ],
+  "det": 66.7
+ },
+ "bench_force_amps|5|walk|switch|wrist": {
+  "level": 150.0,
+  "di": [
+   92.4,
+   2.54
+  ],
+  "det": 100.0
+ },
+ "bench_force_amps|5|walk|switch|hip": {
+  "level": 150.0,
+  "di": [
+   68.46,
+   10.55
+  ],
+  "det": 53.3
+ },
+ "bench_force_amps|5|walk|switch|torso": {
+  "level": 150.0,
+  "di": [
+   91.71,
+   2.39
+  ],
+  "det": 100.0
+ },
+ "bench_force_amps|5|walk|switch|hipM": {
+  "level": 150.0,
+  "di": [
+   89.0,
+   9.04
+  ],
+  "det": 86.7
+ },
+ "bench_force_amps|5|walk|mean|wrist": {
+  "level": 150.0,
+  "di": [
+   93.48,
+   2.67
+  ],
+  "det": 100.0
+ },
+ "bench_force_amps|5|walk|mean|hip": {
+  "level": 150.0,
+  "di": [
+   89.06,
+   10.02
+  ],
+  "det": 86.7
+ },
+ "bench_force_amps|5|stand|switch|wrist": {
+  "level": 150.0,
+  "di": [
+   68.86,
+   7.35
+  ],
+  "det": 66.7
+ },
+ "bench_force_amps|5|stand|switch|hip": {
+  "level": 150.0,
+  "di": [
+   67.33,
+   4.65
+  ],
+  "det": 66.7
+ },
+ "bench_force_amps|5|stand|switch|torso": {
+  "level": 150.0,
+  "di": [
+   66.67,
+   3.81
+  ],
+  "det": 66.7
+ },
+ "bench_force_amps|5|stand|switch|hipM": {
+  "level": 150.0,
+  "di": [
+   67.41,
+   4.53
+  ],
+  "det": 66.7
+ },
+ "bench_force_amps|6|walk|switch|wrist": {
+  "level": 300.0,
+  "di": [
+   89.94,
+   9.22
+  ],
+  "det": 93.3
+ },
+ "bench_force_amps|6|walk|switch|hip": {
+  "level": 300.0,
+  "di": [
+   68.91,
+   12.07
+  ],
+  "det": 53.3
+ },
+ "bench_force_amps|6|walk|switch|torso": {
+  "level": 300.0,
+  "di": [
+   92.83,
+   4.13
+  ],
+  "det": 93.3
+ },
+ "bench_force_amps|6|walk|switch|hipM": {
+  "level": 300.0,
+  "di": [
+   89.61,
+   9.88
+  ],
+  "det": 86.7
+ },
+ "bench_force_amps|6|walk|mean|wrist": {
+  "level": 300.0,
+  "di": [
+   94.15,
+   2.87
+  ],
+  "det": 100.0
+ },
+ "bench_force_amps|6|walk|mean|hip": {
+  "level": 300.0,
+  "di": [
+   89.52,
+   11.08
+  ],
+  "det": 86.7
+ },
+ "bench_force_amps|6|stand|switch|wrist": {
+  "level": 300.0,
+  "di": [
+   69.07,
+   7.46
+  ],
+  "det": 66.7
+ },
+ "bench_force_amps|6|stand|switch|hip": {
+  "level": 300.0,
+  "di": [
+   68.73,
+   4.23
+  ],
+  "det": 66.7
+ },
+ "bench_force_amps|6|stand|switch|torso": {
+  "level": 300.0,
+  "di": [
+   66.76,
+   3.92
+  ],
+  "det": 66.7
+ },
+ "bench_force_amps|6|stand|switch|hipM": {
+  "level": 300.0,
+  "di": [
+   67.38,
+   4.62
+  ],
+  "det": 66.7
+ },
+ "bench_force_amps|7|walk|switch|wrist": {
+  "level": 600.0,
+  "di": [
+   93.01,
+   4.35
+  ],
+  "det": 93.3
+ },
+ "bench_force_amps|7|walk|switch|hip": {
+  "level": 600.0,
+  "di": [
+   66.9,
+   14.71
+  ],
+  "det": 46.7
+ },
+ "bench_force_amps|7|walk|switch|torso": {
+  "level": 600.0,
+  "di": [
+   93.28,
+   4.19
+  ],
+  "det": 93.3
+ },
+ "bench_force_amps|7|walk|switch|hipM": {
+  "level": 600.0,
+  "di": [
+   89.59,
+   10.23
+  ],
+  "det": 86.7
+ },
+ "bench_force_amps|7|walk|mean|wrist": {
+  "level": 600.0,
+  "di": [
+   93.63,
+   4.37
+  ],
+  "det": 93.3
+ },
+ "bench_force_amps|7|walk|mean|hip": {
+  "level": 600.0,
+  "di": [
+   89.79,
+   10.84
+  ],
+  "det": 86.7
+ },
+ "bench_force_amps|7|stand|switch|wrist": {
+  "level": 600.0,
+  "di": [
+   71.2,
+   6.57
+  ],
+  "det": 73.3
+ },
+ "bench_force_amps|7|stand|switch|hip": {
+  "level": 600.0,
+  "di": [
+   68.35,
+   6.26
+  ],
+  "det": 66.7
+ },
+ "bench_force_amps|7|stand|switch|torso": {
+  "level": 600.0,
+  "di": [
+   67.62,
+   4.98
+  ],
+  "det": 66.7
+ },
+ "bench_force_amps|7|stand|switch|hipM": {
+  "level": 600.0,
+  "di": [
+   68.49,
+   6.38
+  ],
+  "det": 66.7
+ },
+ "bench_force_amps|8|walk|switch|wrist": {
+  "level": 800.0,
+  "di": [
+   93.03,
+   4.34
+  ],
+  "det": 93.3
+ },
+ "bench_force_amps|8|walk|switch|hip": {
+  "level": 800.0,
+  "di": [
+   66.98,
+   14.27
+  ],
+  "det": 46.7
+ },
+ "bench_force_amps|8|walk|switch|torso": {
+  "level": 800.0,
+  "di": [
+   93.36,
+   4.22
+  ],
+  "det": 93.3
+ },
+ "bench_force_amps|8|walk|switch|hipM": {
+  "level": 800.0,
+  "di": [
+   89.61,
+   10.28
+  ],
+  "det": 86.7
+ },
+ "bench_force_amps|8|walk|mean|wrist": {
+  "level": 800.0,
+  "di": [
+   93.67,
+   4.4
+  ],
+  "det": 93.3
+ },
+ "bench_force_amps|8|walk|mean|hip": {
+  "level": 800.0,
+  "di": [
+   89.73,
+   11.09
+  ],
+  "det": 86.7
+ },
+ "bench_force_amps|8|stand|switch|wrist": {
+  "level": 800.0,
+  "di": [
+   71.39,
+   6.72
+  ],
+  "det": 73.3
+ },
+ "bench_force_amps|8|stand|switch|hip": {
+  "level": 800.0,
+  "di": [
+   68.34,
+   6.26
+  ],
+  "det": 66.7
+ },
+ "bench_force_amps|8|stand|switch|torso": {
+  "level": 800.0,
+  "di": [
+   67.6,
+   4.94
+  ],
+  "det": 66.7
+ },
+ "bench_force_amps|8|stand|switch|hipM": {
+  "level": 800.0,
+  "di": [
+   68.62,
+   6.61
+  ],
+  "det": 66.7
+ },
+ "bench_force_amps|9|walk|switch|wrist": {
+  "level": 900.0,
+  "di": [
+   93.04,
+   4.36
+  ],
+  "det": 93.3
+ },
+ "bench_force_amps|9|walk|switch|hip": {
+  "level": 900.0,
+  "di": [
+   68.74,
+   12.13
+  ],
+  "det": 46.7
+ },
+ "bench_force_amps|9|walk|switch|torso": {
+  "level": 900.0,
+  "di": [
+   93.38,
+   4.24
+  ],
+  "det": 93.3
+ },
+ "bench_force_amps|9|walk|switch|hipM": {
+  "level": 900.0,
+  "di": [
+   89.62,
+   10.28
+  ],
+  "det": 86.7
+ },
+ "bench_force_amps|9|walk|mean|wrist": {
+  "level": 900.0,
+  "di": [
+   93.68,
+   4.38
+  ],
+  "det": 93.3
+ },
+ "bench_force_amps|9|walk|mean|hip": {
+  "level": 900.0,
+  "di": [
+   89.74,
+   11.06
+  ],
+  "det": 86.7
+ },
+ "bench_force_amps|9|stand|switch|wrist": {
+  "level": 900.0,
+  "di": [
+   71.39,
+   6.72
+  ],
+  "det": 73.3
+ },
+ "bench_force_amps|9|stand|switch|hip": {
+  "level": 900.0,
+  "di": [
+   68.34,
+   6.26
+  ],
+  "det": 66.7
+ },
+ "bench_force_amps|9|stand|switch|torso": {
+  "level": 900.0,
+  "di": [
+   67.6,
+   4.94
+  ],
+  "det": 66.7
+ },
+ "bench_force_amps|9|stand|switch|hipM": {
+  "level": 900.0,
+  "di": [
+   68.61,
+   6.59
+  ],
+  "det": 66.7
+ },
+ "sens_noise|0|walk|switch|wrist": {
+  "level": 20.0,
+  "di": [
+   93.05,
+   4.38
+  ],
+  "det": 93.3
+ },
+ "sens_noise|0|walk|switch|hip": {
+  "level": 20.0,
+  "di": [
+   67.55,
+   14.74
+  ],
+  "det": 46.7
+ },
+ "sens_noise|0|walk|switch|torso": {
+  "level": 20.0,
+  "di": [
+   93.4,
+   4.3
+  ],
+  "det": 93.3
+ },
+ "sens_noise|0|walk|switch|hipM": {
+  "level": 20.0,
+  "di": [
+   89.64,
+   10.31
+  ],
+  "det": 86.7
+ },
+ "sens_noise|0|walk|mean|wrist": {
+  "level": 20.0,
+  "di": [
+   93.69,
+   4.41
+  ],
+  "det": 93.3
+ },
+ "sens_noise|0|walk|mean|hip": {
+  "level": 20.0,
+  "di": [
+   89.59,
+   11.54
+  ],
+  "det": 86.7
+ },
+ "sens_noise|0|stand|switch|wrist": {
+  "level": 20.0,
+  "di": [
+   71.24,
+   6.74
+  ],
+  "det": 73.3
+ },
+ "sens_noise|0|stand|switch|hip": {
+  "level": 20.0,
+  "di": [
+   68.6,
+   6.58
+  ],
+  "det": 66.7
+ },
+ "sens_noise|0|stand|switch|torso": {
+  "level": 20.0,
+  "di": [
+   67.52,
+   4.83
+  ],
+  "det": 66.7
+ },
+ "sens_noise|0|stand|switch|hipM": {
+  "level": 20.0,
+  "di": [
+   68.69,
+   6.59
+  ],
+  "det": 66.7
+ },
+ "sens_noise|1|walk|switch|wrist": {
+  "level": 75.0,
+  "di": [
+   93.03,
+   4.34
+  ],
+  "det": 93.3
+ },
+ "sens_noise|1|walk|switch|hip": {
+  "level": 75.0,
+  "di": [
+   66.98,
+   14.27
+  ],
+  "det": 46.7
+ },
+ "sens_noise|1|walk|switch|torso": {
+  "level": 75.0,
+  "di": [
+   93.36,
+   4.22
+  ],
+  "det": 93.3
+ },
+ "sens_noise|1|walk|switch|hipM": {
+  "level": 75.0,
+  "di": [
+   89.61,
+   10.28
+  ],
+  "det": 86.7
+ },
+ "sens_noise|1|walk|mean|wrist": {
+  "level": 75.0,
+  "di": [
+   93.67,
+   4.4
+  ],
+  "det": 93.3
+ },
+ "sens_noise|1|walk|mean|hip": {
+  "level": 75.0,
+  "di": [
+   89.73,
+   11.09
+  ],
+  "det": 86.7
+ },
+ "sens_noise|1|stand|switch|wrist": {
+  "level": 75.0,
+  "di": [
+   71.39,
+   6.72
+  ],
+  "det": 73.3
+ },
+ "sens_noise|1|stand|switch|hip": {
+  "level": 75.0,
+  "di": [
+   68.34,
+   6.26
+  ],
+  "det": 66.7
+ },
+ "sens_noise|1|stand|switch|torso": {
+  "level": 75.0,
+  "di": [
+   67.6,
+   4.94
+  ],
+  "det": 66.7
+ },
+ "sens_noise|1|stand|switch|hipM": {
+  "level": 75.0,
+  "di": [
+   68.62,
+   6.61
+  ],
+  "det": 66.7
+ },
+ "sens_noise|2|walk|switch|wrist": {
+  "level": 80.0,
+  "di": [
+   93.03,
+   4.34
+  ],
+  "det": 93.3
+ },
+ "sens_noise|2|walk|switch|hip": {
+  "level": 80.0,
+  "di": [
+   66.91,
+   14.46
+  ],
+  "det": 46.7
+ },
+ "sens_noise|2|walk|switch|torso": {
+  "level": 80.0,
+  "di": [
+   93.35,
+   4.22
+  ],
+  "det": 93.3
+ },
+ "sens_noise|2|walk|switch|hipM": {
+  "level": 80.0,
+  "di": [
+   89.61,
+   10.28
+  ],
+  "det": 86.7
+ },
+ "sens_noise|2|walk|mean|wrist": {
+  "level": 80.0,
+  "di": [
+   93.67,
+   4.4
+  ],
+  "det": 93.3
+ },
+ "sens_noise|2|walk|mean|hip": {
+  "level": 80.0,
+  "di": [
+   89.74,
+   11.1
+  ],
+  "det": 86.7
+ },
+ "sens_noise|2|stand|switch|wrist": {
+  "level": 80.0,
+  "di": [
+   71.31,
+   6.59
+  ],
+  "det": 73.3
+ },
+ "sens_noise|2|stand|switch|hip": {
+  "level": 80.0,
+  "di": [
+   68.33,
+   6.25
+  ],
+  "det": 66.7
+ },
+ "sens_noise|2|stand|switch|torso": {
+  "level": 80.0,
+  "di": [
+   67.59,
+   4.92
+  ],
+  "det": 66.7
+ },
+ "sens_noise|2|stand|switch|hipM": {
+  "level": 80.0,
+  "di": [
+   68.62,
+   6.61
+  ],
+  "det": 66.7
+ },
+ "sens_noise|3|walk|switch|wrist": {
+  "level": 320.0,
+  "di": [
+   93.25,
+   2.81
+  ],
+  "det": 100.0
+ },
+ "sens_noise|3|walk|switch|hip": {
+  "level": 320.0,
+  "di": [
+   67.85,
+   11.5
+  ],
+  "det": 46.7
+ },
+ "sens_noise|3|walk|switch|torso": {
+  "level": 320.0,
+  "di": [
+   92.84,
+   2.57
+  ],
+  "det": 100.0
+ },
+ "sens_noise|3|walk|switch|hipM": {
+  "level": 320.0,
+  "di": [
+   89.43,
+   10.12
+  ],
+  "det": 86.7
+ },
+ "sens_noise|3|walk|mean|wrist": {
+  "level": 320.0,
+  "di": [
+   94.02,
+   2.89
+  ],
+  "det": 100.0
+ },
+ "sens_noise|3|walk|mean|hip": {
+  "level": 320.0,
+  "di": [
+   89.32,
+   11.0
+  ],
+  "det": 86.7
+ },
+ "sens_noise|3|stand|switch|wrist": {
+  "level": 320.0,
+  "di": [
+   67.09,
+   4.94
+  ],
+  "det": 66.7
+ },
+ "sens_noise|3|stand|switch|hip": {
+  "level": 320.0,
+  "di": [
+   67.37,
+   4.67
+  ],
+  "det": 66.7
+ },
+ "sens_noise|3|stand|switch|torso": {
+  "level": 320.0,
+  "di": [
+   66.41,
+   3.84
+  ],
+  "det": 66.7
+ },
+ "sens_noise|3|stand|switch|hipM": {
+  "level": 320.0,
+  "di": [
+   66.63,
+   4.58
+  ],
+  "det": 66.7
+ },
+ "sens_noise|4|walk|switch|wrist": {
+  "level": 1280.0,
+  "di": [
+   82.19,
+   9.31
+  ],
+  "det": 73.3
+ },
+ "sens_noise|4|walk|switch|hip": {
+  "level": 1280.0,
+  "di": [
+   63.63,
+   7.91
+  ],
+  "det": 46.7
+ },
+ "sens_noise|4|walk|switch|torso": {
+  "level": 1280.0,
+  "di": [
+   73.41,
+   6.32
+  ],
+  "det": 66.7
+ },
+ "sens_noise|4|walk|switch|hipM": {
+  "level": 1280.0,
+  "di": [
+   84.49,
+   7.76
+  ],
+  "det": 86.7
+ },
+ "sens_noise|4|walk|mean|wrist": {
+  "level": 1280.0,
+  "di": [
+   89.36,
+   2.28
+  ],
+  "det": 86.7
+ },
+ "sens_noise|4|walk|mean|hip": {
+  "level": 1280.0,
+  "di": [
+   82.57,
+   8.55
+  ],
+  "det": 80.0
+ },
+ "sens_noise|4|stand|switch|wrist": {
+  "level": 1280.0,
+  "di": [
+   66.43,
+   6.53
+  ],
+  "det": 66.7
+ },
+ "sens_noise|4|stand|switch|hip": {
+  "level": 1280.0,
+  "di": [
+   63.17,
+   2.06
+  ],
+  "det": 66.7
+ },
+ "sens_noise|4|stand|switch|torso": {
+  "level": 1280.0,
+  "di": [
+   61.81,
+   1.64
+  ],
+  "det": 66.7
+ },
+ "sens_noise|4|stand|switch|hipM": {
+  "level": 1280.0,
+  "di": [
+   63.16,
+   3.94
+  ],
+  "det": 66.7
+ },
+ "sens_noise|5|walk|switch|wrist": {
+  "level": 5120.0,
+  "di": [
+   39.27,
+   8.93
+  ],
+  "det": 0.0
+ },
+ "sens_noise|5|walk|switch|hip": {
+  "level": 5120.0,
+  "di": [
+   27.09,
+   9.5
+  ],
+  "det": 0.0
+ },
+ "sens_noise|5|walk|switch|torso": {
+  "level": 5120.0,
+  "di": [
+   23.56,
+   4.4
+  ],
+  "det": 0.0
+ },
+ "sens_noise|5|walk|switch|hipM": {
+  "level": 5120.0,
+  "di": [
+   40.94,
+   10.27
+  ],
+  "det": 0.0
+ },
+ "sens_noise|5|walk|mean|wrist": {
+  "level": 5120.0,
+  "di": [
+   49.49,
+   8.81
+  ],
+  "det": 20.0
+ },
+ "sens_noise|5|walk|mean|hip": {
+  "level": 5120.0,
+  "di": [
+   35.55,
+   10.78
+  ],
+  "det": 0.0
+ },
+ "sens_noise|5|stand|switch|wrist": {
+  "level": 5120.0,
+  "di": [
+   61.36,
+   4.95
+  ],
+  "det": 66.7
+ },
+ "sens_noise|5|stand|switch|hip": {
+  "level": 5120.0,
+  "di": [
+   56.73,
+   2.44
+  ],
+  "det": 66.7
+ },
+ "sens_noise|5|stand|switch|torso": {
+  "level": 5120.0,
+  "di": [
+   54.08,
+   3.43
+  ],
+  "det": 66.7
+ },
+ "sens_noise|5|stand|switch|hipM": {
+  "level": 5120.0,
+  "di": [
+   61.9,
+   1.54
+  ],
+  "det": 66.7
+ },
+ "sens_noise|6|walk|switch|wrist": {
+  "level": 20480.0,
+  "di": [
+   5.99,
+   3.96
+  ],
+  "det": 0.0
+ },
+ "sens_noise|6|walk|switch|hip": {
+  "level": 20480.0,
+  "di": [
+   6.81,
+   2.15
+  ],
+  "det": 0.0
+ },
+ "sens_noise|6|walk|switch|torso": {
+  "level": 20480.0,
+  "di": [
+   5.17,
+   2.59
+  ],
+  "det": 0.0
+ },
+ "sens_noise|6|walk|switch|hipM": {
+  "level": 20480.0,
+  "di": [
+   5.91,
+   6.12
+  ],
+  "det": 0.0
+ },
+ "sens_noise|6|walk|mean|wrist": {
+  "level": 20480.0,
+  "di": [
+   9.28,
+   4.83
+  ],
+  "det": 0.0
+ },
+ "sens_noise|6|walk|mean|hip": {
+  "level": 20480.0,
+  "di": [
+   8.19,
+   3.4
+  ],
+  "det": 0.0
+ },
+ "sens_noise|6|stand|switch|wrist": {
+  "level": 20480.0,
+  "di": [
+   30.8,
+   2.56
+  ],
+  "det": 33.3
+ },
+ "sens_noise|6|stand|switch|hip": {
+  "level": 20480.0,
+  "di": [
+   24.08,
+   3.81
+  ],
+  "det": 0.0
+ },
+ "sens_noise|6|stand|switch|torso": {
+  "level": 20480.0,
+  "di": [
+   14.94,
+   4.4
+  ],
+  "det": 0.0
+ },
+ "sens_noise|6|stand|switch|hipM": {
+  "level": 20480.0,
+  "di": [
+   33.63,
+   4.61
+  ],
+  "det": 33.3
+ },
+ "sens_noise|7|walk|switch|wrist": {
+  "level": 81920.0,
+  "di": [
+   2.78,
+   4.49
+  ],
+  "det": 0.0
+ },
+ "sens_noise|7|walk|switch|hip": {
+  "level": 81920.0,
+  "di": [
+   2.19,
+   2.32
+  ],
+  "det": 0.0
+ },
+ "sens_noise|7|walk|switch|torso": {
+  "level": 81920.0,
+  "di": [
+   0.61,
+   1.68
+  ],
+  "det": 0.0
+ },
+ "sens_noise|7|walk|switch|hipM": {
+  "level": 81920.0,
+  "di": [
+   2.0,
+   2.03
+  ],
+  "det": 0.0
+ },
+ "sens_noise|7|walk|mean|wrist": {
+  "level": 81920.0,
+  "di": [
+   2.94,
+   4.66
+  ],
+  "det": 0.0
+ },
+ "sens_noise|7|walk|mean|hip": {
+  "level": 81920.0,
+  "di": [
+   2.51,
+   1.85
+  ],
+  "det": 0.0
+ },
+ "sens_noise|7|stand|switch|wrist": {
+  "level": 81920.0,
+  "di": [
+   6.01,
+   2.98
+  ],
+  "det": 0.0
+ },
+ "sens_noise|7|stand|switch|hip": {
+  "level": 81920.0,
+  "di": [
+   4.53,
+   1.42
+  ],
+  "det": 0.0
+ },
+ "sens_noise|7|stand|switch|torso": {
+  "level": 81920.0,
+  "di": [
+   2.56,
+   1.71
+  ],
+  "det": 0.0
+ },
+ "sens_noise|7|stand|switch|hipM": {
+  "level": 81920.0,
+  "di": [
+   7.66,
+   3.65
+  ],
+  "det": 0.0
+ },
+ "loss|0": [
+  5.25,
+  2.19
+ ],
+ "loss|1": [
+  9.33,
+  1.83
+ ],
+ "loss|2": [
+  22.75,
+  10.42
+ ],
+ "loss|3": [
+  15.18,
+  16.88
+ ],
+ "loss|4": [
+  22.36,
+  7.73
+ ],
+ "level|0": {
+  "force": 10.0,
+  "rms_all": 0.0432,
+  "rms_above_2p5": 0.011,
+  "rel_800N": {
+   "B1": -7.7,
+   "B2": -29.3,
+   "T1": -30.3,
+   "B3": -30.6
+  }
+ },
+ "level|1": {
+  "force": 30.0,
+  "rms_all": 0.0454,
+  "rms_above_2p5": 0.0174,
+  "rel_800N": {
+   "B1": -7.6,
+   "B2": -25.9,
+   "T1": -26.6,
+   "B3": -26.6
+  }
+ },
+ "level|2": {
+  "force": 60.0,
+  "rms_all": 0.0529,
+  "rms_above_2p5": 0.0316,
+  "rel_800N": {
+   "B1": -7.5,
+   "B2": -21.5,
+   "T1": -22.0,
+   "B3": -21.9
+  }
+ },
+ "level|3": {
+  "force": 90.0,
+  "rms_all": 0.0633,
+  "rms_above_2p5": 0.0463,
+  "rel_800N": {
+   "B1": -7.4,
+   "B2": -18.5,
+   "T1": -18.7,
+   "B3": -18.7
+  }
+ },
+ "level|4": {
+  "force": 120.0,
+  "rms_all": 0.0754,
+  "rms_above_2p5": 0.0612,
+  "rel_800N": {
+   "B1": -7.2,
+   "B2": -16.2,
+   "T1": -16.4,
+   "B3": -16.3
+  }
+ },
+ "level|5": {
+  "force": 150.0,
+  "rms_all": 0.0886,
+  "rms_above_2p5": 0.0761,
+  "rel_800N": {
+   "B1": -6.9,
+   "B2": -14.4,
+   "T1": -14.5,
+   "B3": -14.4
+  }
+ },
+ "level|6": {
+  "force": 300.0,
+  "rms_all": 0.1604,
+  "rms_above_2p5": 0.1511,
+  "rel_800N": {
+   "B1": -5.4,
+   "B2": -8.5,
+   "T1": -8.5,
+   "B3": -8.5
+  }
+ },
+ "level|7": {
+  "force": 600.0,
+  "rms_all": 0.3118,
+  "rms_above_2p5": 0.3016,
+  "rel_800N": {
+   "B1": -1.9,
+   "B2": -2.5,
+   "T1": -2.5,
+   "B3": -2.5
+  }
+ },
+ "level|8": {
+  "force": 800.0,
+  "rms_all": 0.4137,
+  "rms_above_2p5": 0.4019,
+  "rel_800N": {
+   "B1": 0.0,
+   "B2": 0.0,
+   "T1": 0.0,
+   "B3": 0.0
+  }
+ },
+ "level|9": {
+  "force": 900.0,
+  "rms_all": 0.4649,
+  "rms_above_2p5": 0.4521,
+  "rel_800N": {
+   "B1": 0.9,
+   "B2": 1.0,
+   "T1": 1.0,
+   "B3": 1.0
+  }
+ },
+ "source|0|wrist|B2": {
+  "unshifted": 87,
+  "first_mode": 2,
+  "others": 0,
+  "noise": 11,
+  "diff_db": -0.5
+ },
+ "source|0|wrist|T1": {
+  "unshifted": 23,
+  "first_mode": 67,
+  "others": 1,
+  "noise": 9,
+  "diff_db": 1.2
+ },
+ "source|0|wrist|B3": {
+  "unshifted": 38,
+  "first_mode": 18,
+  "others": 2,
+  "noise": 43,
+  "diff_db": 0.1
+ },
+ "source|0|hip|B2": {
+  "unshifted": 13,
+  "first_mode": 70,
+  "others": 13,
+  "noise": 4,
+  "diff_db": -1.2
+ },
+ "source|0|hip|T1": {
+  "unshifted": 19,
+  "first_mode": 59,
+  "others": 6,
+  "noise": 15,
+  "diff_db": 0.8
+ },
+ "source|0|hip|B3": {
+  "unshifted": 30,
+  "first_mode": 14,
+  "others": 16,
+  "noise": 40,
+  "diff_db": -0.6
+ },
+ "source|1|wrist|B2": {
+  "unshifted": 93,
+  "first_mode": 1,
+  "others": 0,
+  "noise": 6,
+  "diff_db": -0.4
+ },
+ "source|1|wrist|T1": {
+  "unshifted": 41,
+  "first_mode": 52,
+  "others": 1,
+  "noise": 7,
+  "diff_db": 0.9
+ },
+ "source|1|wrist|B3": {
+  "unshifted": 60,
+  "first_mode": 11,
+  "others": 2,
+  "noise": 27,
+  "diff_db": 0.0
+ },
+ "source|1|hip|B2": {
+  "unshifted": 25,
+  "first_mode": 60,
+  "others": 11,
+  "noise": 4,
+  "diff_db": -1.1
+ },
+ "source|1|hip|T1": {
+  "unshifted": 34,
+  "first_mode": 43,
+  "others": 12,
+  "noise": 11,
+  "diff_db": 0.5
+ },
+ "source|1|hip|B3": {
+  "unshifted": 44,
+  "first_mode": 8,
+  "others": 25,
+  "noise": 23,
+  "diff_db": -0.4
+ },
+ "source|2|wrist|B2": {
+  "unshifted": 97,
+  "first_mode": 0,
+  "others": 0,
+  "noise": 2,
+  "diff_db": -0.3
+ },
+ "source|2|wrist|T1": {
+  "unshifted": 67,
+  "first_mode": 29,
+  "others": 1,
+  "noise": 4,
+  "diff_db": 0.4
+ },
+ "source|2|wrist|B3": {
+  "unshifted": 81,
+  "first_mode": 5,
+  "others": 2,
+  "noise": 12,
+  "diff_db": -0.0
+ },
+ "source|2|hip|B2": {
+  "unshifted": 48,
+  "first_mode": 40,
+  "others": 9,
+  "noise": 3,
+  "diff_db": -0.8
+ },
+ "source|2|hip|T1": {
+  "unshifted": 53,
+  "first_mode": 22,
+  "others": 19,
+  "noise": 6,
+  "diff_db": 0.3
+ },
+ "source|2|hip|B3": {
+  "unshifted": 54,
+  "first_mode": 3,
+  "others": 33,
+  "noise": 10,
+  "diff_db": -0.2
+ },
+ "source|4|wrist|B2": {
+  "unshifted": 99,
+  "first_mode": 0,
+  "others": 0,
+  "noise": 1,
+  "diff_db": -0.2
+ },
+ "source|4|wrist|T1": {
+  "unshifted": 87,
+  "first_mode": 11,
+  "others": 1,
+  "noise": 1,
+  "diff_db": 0.1
+ },
+ "source|4|wrist|B3": {
+  "unshifted": 93,
+  "first_mode": 2,
+  "others": 2,
+  "noise": 4,
+  "diff_db": -0.0
+ },
+ "source|4|hip|B2": {
+  "unshifted": 74,
+  "first_mode": 19,
+  "others": 7,
+  "noise": 1,
+  "diff_db": -0.5
+ },
+ "source|4|hip|T1": {
+  "unshifted": 66,
+  "first_mode": 8,
+  "others": 24,
+  "noise": 2,
+  "diff_db": 0.1
+ },
+ "source|4|hip|B3": {
+  "unshifted": 59,
+  "first_mode": 1,
+  "others": 37,
+  "noise": 3,
+  "diff_db": -0.0
+ },
+ "source|8|wrist|B2": {
+  "unshifted": 100,
+  "first_mode": 0,
+  "others": 0,
+  "noise": 0,
+  "diff_db": -0.1
+ },
+ "source|8|wrist|T1": {
+  "unshifted": 99,
+  "first_mode": 1,
+  "others": 0,
+  "noise": 0,
+  "diff_db": -0.0
+ },
+ "source|8|wrist|B3": {
+  "unshifted": 98,
+  "first_mode": 0,
+  "others": 2,
+  "noise": 0,
+  "diff_db": -0.0
+ },
+ "source|8|hip|B2": {
+  "unshifted": 93,
+  "first_mode": 1,
+  "others": 5,
+  "noise": 0,
+  "diff_db": -0.1
+ },
+ "source|8|hip|T1": {
+  "unshifted": 73,
+  "first_mode": 1,
+  "others": 26,
+  "noise": 0,
+  "diff_db": 0.0
+ },
+ "source|8|hip|B3": {
+  "unshifted": 61,
+  "first_mode": 0,
+  "others": 38,
+  "noise": 0,
+  "diff_db": 0.0
+ },
+ "mode|B1|walk|switch|wrist": [
+  99.7,
+  0.0
+ ],
+ "mode|B1|walk|switch|hip": [
+  99.5,
+  0.1
+ ],
+ "mode|B1|walk|switch|torso": [
+  99.7,
+  0.0
+ ],
+ "mode|B1|walk|switch|hipM": [
+  99.8,
+  0.0
+ ],
+ "mode|B1|walk|mean|wrist": [
+  99.7,
+  0.1
+ ],
+ "mode|B1|walk|mean|hip": [
+  99.7,
+  0.1
+ ],
+ "mode|B1|stand|switch|wrist": [
+  98.9,
+  0.1
+ ],
+ "mode|B1|stand|switch|hip": [
+  99.0,
+  0.1
+ ],
+ "mode|B1|stand|switch|torso": [
+  98.9,
+  0.1
+ ],
+ "mode|B1|stand|switch|hipM": [
+  99.0,
+  0.1
+ ],
+ "mode|B2|walk|switch|wrist": [
+  98.0,
+  0.7
+ ],
+ "mode|B2|walk|switch|hip": [
+  85.3,
+  2.8
+ ],
+ "mode|B2|walk|switch|torso": [
+  97.8,
+  0.8
+ ],
+ "mode|B2|walk|switch|hipM": [
+  97.8,
+  0.8
+ ],
+ "mode|B2|walk|mean|wrist": [
+  98.7,
+  0.3
+ ],
+ "mode|B2|walk|mean|hip": [
+  98.5,
+  0.4
+ ],
+ "mode|B2|stand|switch|wrist": [
+  27.4,
+  23.7
+ ],
+ "mode|B2|stand|switch|hip": [
+  18.8,
+  24.6
+ ],
+ "mode|B2|stand|switch|torso": [
+  16.6,
+  21.5
+ ],
+ "mode|B2|stand|switch|hipM": [
+  19.6,
+  25.8
+ ],
+ "mode|T1|walk|switch|wrist": [
+  96.3,
+  1.5
+ ],
+ "mode|T1|walk|switch|hip": [
+  61.1,
+  40.7
+ ],
+ "mode|T1|walk|switch|torso": [
+  96.7,
+  1.3
+ ],
+ "mode|T1|walk|switch|hipM": [
+  84.1,
+  32.6
+ ],
+ "mode|T1|walk|mean|wrist": [
+  96.7,
+  1.1
+ ],
+ "mode|T1|walk|mean|hip": [
+  83.8,
+  34.1
+ ],
+ "mode|T1|stand|switch|wrist": [
+  96.7,
+  0.3
+ ],
+ "mode|T1|stand|switch|hip": [
+  96.0,
+  0.4
+ ],
+ "mode|T1|stand|switch|torso": [
+  97.1,
+  0.3
+ ],
+ "mode|T1|stand|switch|hipM": [
+  96.0,
+  0.4
+ ],
+ "mode|B3|walk|switch|wrist": [
+  84.9,
+  12.6
+ ],
+ "mode|B3|walk|switch|hip": [
+  54.5,
+  24.4
+ ],
+ "mode|B3|walk|switch|torso": [
+  85.6,
+  12.3
+ ],
+ "mode|B3|walk|switch|hipM": [
+  86.9,
+  12.4
+ ],
+ "mode|B3|walk|mean|wrist": [
+  85.6,
+  12.8
+ ],
+ "mode|B3|walk|mean|hip": [
+  86.9,
+  12.4
+ ],
+ "mode|B3|stand|switch|wrist": [
+  90.1,
+  5.3
+ ],
+ "mode|B3|stand|switch|hip": [
+  90.2,
+  8.4
+ ],
+ "mode|B3|stand|switch|torso": [
+  89.1,
+  8.5
+ ],
+ "mode|B3|stand|switch|hipM": [
+  90.3,
+  8.3
+ ],
+ "mode|L1|walk|switch|wrist": [
+  3.1,
+  3.5
+ ],
+ "mode|L1|walk|switch|hip": [
+  47.2,
+  39.4
+ ],
+ "mode|L1|walk|switch|torso": [
+  24.1,
+  13.2
+ ],
+ "mode|L1|walk|switch|hipM": [
+  64.6,
+  24.0
+ ],
+ "mode|L1|walk|mean|wrist": [
+  3.0,
+  3.5
+ ],
+ "mode|L1|walk|mean|hip": [
+  63.6,
+  25.9
+ ],
+ "mode|L1|stand|switch|wrist": [
+  1.1,
+  2.2
+ ],
+ "mode|L1|stand|switch|hip": [
+  76.5,
+  13.7
+ ],
+ "mode|L1|stand|switch|torso": [
+  18.8,
+  8.4
+ ],
+ "mode|L1|stand|switch|hipM": [
+  76.9,
+  13.8
+ ],
+ "mode|T2|walk|switch|wrist": [
+  51.9,
+  12.9
+ ],
+ "mode|T2|walk|switch|hip": [
+  62.5,
+  15.7
+ ],
+ "mode|T2|walk|switch|torso": [
+  62.5,
+  19.1
+ ],
+ "mode|T2|walk|switch|hipM": [
+  70.8,
+  12.6
+ ],
+ "mode|T2|walk|mean|wrist": [
+  48.7,
+  11.9
+ ],
+ "mode|T2|walk|mean|hip": [
+  58.4,
+  22.5
+ ],
+ "mode|T2|stand|switch|wrist": [
+  33.1,
+  5.6
+ ],
+ "mode|T2|stand|switch|hip": [
+  39.4,
+  4.2
+ ],
+ "mode|T2|stand|switch|torso": [
+  36.0,
+  5.3
+ ],
+ "mode|T2|stand|switch|hipM": [
+  39.7,
+  4.6
+ ],
+ "mode|T3|walk|switch|wrist": [
+  34.9,
+  10.1
+ ],
+ "mode|T3|walk|switch|hip": [
+  37.6,
+  30.0
+ ],
+ "mode|T3|walk|switch|torso": [
+  38.7,
+  10.1
+ ],
+ "mode|T3|walk|switch|hipM": [
+  47.8,
+  7.0
+ ],
+ "mode|T3|walk|mean|wrist": [
+  39.0,
+  12.7
+ ],
+ "mode|T3|walk|mean|hip": [
+  43.4,
+  11.7
+ ],
+ "mode|T3|stand|switch|wrist": [
+  25.3,
+  9.2
+ ],
+ "mode|T3|stand|switch|hip": [
+  30.7,
+  8.9
+ ],
+ "mode|T3|stand|switch|torso": [
+  29.2,
+  7.9
+ ],
+ "mode|T3|stand|switch|hipM": [
+  31.0,
+  9.0
+ ],
+ "false|0|walk|switch|wrist": 7.1,
+ "false|0|walk|switch|hip": 14.3,
+ "false|0|walk|switch|torso": 5.7,
+ "false|0|walk|switch|hipM": 8.6,
+ "false|0|walk|mean|wrist": 5.7,
+ "false|0|walk|mean|hip": 7.1,
+ "false|0|stand|switch|wrist": 0.0,
+ "false|0|stand|switch|hip": 0.0,
+ "false|0|stand|switch|torso": 0.0,
+ "false|0|stand|switch|hipM": 0.0,
+ "false|1|walk|switch|wrist": 5.0,
+ "false|1|walk|switch|hip": 12.9,
+ "false|1|walk|switch|torso": 5.0,
+ "false|1|walk|switch|hipM": 5.7,
+ "false|1|walk|mean|wrist": 6.4,
+ "false|1|walk|mean|hip": 6.4,
+ "false|1|stand|switch|wrist": 0.0,
+ "false|1|stand|switch|hip": 0.0,
+ "false|1|stand|switch|torso": 0.0,
+ "false|1|stand|switch|hipM": 0.0,
+ "false|2|walk|switch|wrist": 4.3,
+ "false|2|walk|switch|hip": 10.7,
+ "false|2|walk|switch|torso": 4.3,
+ "false|2|walk|switch|hipM": 3.6,
+ "false|2|walk|mean|wrist": 3.6,
+ "false|2|walk|mean|hip": 3.6,
+ "false|2|stand|switch|wrist": 1.4,
+ "false|2|stand|switch|hip": 0.0,
+ "false|2|stand|switch|torso": 2.8,
+ "false|2|stand|switch|hipM": 1.4,
+ "false|3|walk|switch|wrist": 3.6,
+ "false|3|walk|switch|hip": 8.6,
+ "false|3|walk|switch|torso": 3.6,
+ "false|3|walk|switch|hipM": 3.6,
+ "false|3|walk|mean|wrist": 3.6,
+ "false|3|walk|mean|hip": 3.6,
+ "false|3|stand|switch|wrist": 2.1,
+ "false|3|stand|switch|hip": 0.0,
+ "false|3|stand|switch|torso": 4.1,
+ "false|3|stand|switch|hipM": 0.7,
+ "false|4|walk|switch|wrist": 3.6,
+ "false|4|walk|switch|hip": 6.4,
+ "false|4|walk|switch|torso": 3.6,
+ "false|4|walk|switch|hipM": 3.6,
+ "false|4|walk|mean|wrist": 2.9,
+ "false|4|walk|mean|hip": 2.9,
+ "false|4|stand|switch|wrist": 2.1,
+ "false|4|stand|switch|hip": 0.7,
+ "false|4|stand|switch|torso": 4.8,
+ "false|4|stand|switch|hipM": 0.7,
+ "false|5|walk|switch|wrist": 3.6,
+ "false|5|walk|switch|hip": 5.7,
+ "false|5|walk|switch|torso": 4.3,
+ "false|5|walk|switch|hipM": 3.6,
+ "false|5|walk|mean|wrist": 1.4,
+ "false|5|walk|mean|hip": 2.1,
+ "false|5|stand|switch|wrist": 1.4,
+ "false|5|stand|switch|hip": 0.7,
+ "false|5|stand|switch|torso": 2.8,
+ "false|5|stand|switch|hipM": 0.7,
+ "false|6|walk|switch|wrist": 4.3,
+ "false|6|walk|switch|hip": 3.6,
+ "false|6|walk|switch|torso": 5.0,
+ "false|6|walk|switch|hipM": 3.6,
+ "false|6|walk|mean|wrist": 0.0,
+ "false|6|walk|mean|hip": 0.0,
+ "false|6|stand|switch|wrist": 1.4,
+ "false|6|stand|switch|hip": 0.7,
+ "false|6|stand|switch|torso": 2.8,
+ "false|6|stand|switch|hipM": 1.4,
+ "false|7|walk|switch|wrist": 3.6,
+ "false|7|walk|switch|hip": 3.6,
+ "false|7|walk|switch|torso": 3.6,
+ "false|7|walk|switch|hipM": 2.1,
+ "false|7|walk|mean|wrist": 0.0,
+ "false|7|walk|mean|hip": 0.0,
+ "false|7|stand|switch|wrist": 2.1,
+ "false|7|stand|switch|hip": 1.4,
+ "false|7|stand|switch|torso": 1.4,
+ "false|7|stand|switch|hipM": 1.4,
+ "false|8|walk|switch|wrist": 2.9,
+ "false|8|walk|switch|hip": 1.4,
+ "false|8|walk|switch|torso": 3.6,
+ "false|8|walk|switch|hipM": 2.9,
+ "false|8|walk|mean|wrist": 0.0,
+ "false|8|walk|mean|hip": 0.0,
+ "false|8|stand|switch|wrist": 1.4,
+ "false|8|stand|switch|hip": 1.4,
+ "false|8|stand|switch|torso": 2.1,
+ "false|8|stand|switch|hipM": 1.4,
+ "false|9|walk|switch|wrist": 2.9,
+ "false|9|walk|switch|hip": 1.4,
+ "false|9|walk|switch|torso": 2.9,
+ "false|9|walk|switch|hipM": 2.9,
+ "false|9|walk|mean|wrist": 0.0,
+ "false|9|walk|mean|hip": 0.0,
+ "false|9|stand|switch|wrist": 1.4,
+ "false|9|stand|switch|hip": 1.4,
+ "false|9|stand|switch|torso": 2.1,
+ "false|9|stand|switch|hipM": 1.4,
+ "both|detected|hip": {
+  "walk": [
+   50.4,
+   5.1
+  ],
+  "stand": [
+   58.6,
+   0.5
+  ],
+  "any": [
+   85.3,
+   0.5
+  ],
+  "n": 139,
+  "cases": 48
+ },
+ "both|false alarms|hip": {
+  "walk": [
+   4.3,
+   0.6
+  ],
+  "stand": [
+   3.3,
+   1.8
+  ],
+  "any": [
+   7.6,
+   1.7
+  ],
+  "n": 1496,
+  "cases": 47
+ },
+ "both|detected|wrist": {
+  "walk": [
+   78.8,
+   2.9
+  ],
+  "stand": [
+   59.9,
+   2.0
+  ],
+  "any": [
+   89.8,
+   1.0
+  ],
+  "n": 139,
+  "cases": 48
+ },
+ "both|false alarms|wrist": {
+  "walk": [
+   3.6,
+   1.2
+  ],
+  "stand": [
+   3.6,
+   1.9
+  ],
+  "any": [
+   6.9,
+   2.0
+  ],
+  "n": 1496,
+  "cases": 47
+ },
+ "both|detected|torso": {
+  "walk": [
+   77.4,
+   3.4
+  ],
+  "stand": [
+   59.0,
+   1.4
+  ],
+  "any": [
+   89.5,
+   1.6
+  ],
+  "n": 139,
+  "cases": 48
+ },
+ "both|false alarms|torso": {
+  "walk": [
+   3.6,
+   1.2
+  ],
+  "stand": [
+   4.1,
+   1.9
+  ],
+  "any": [
+   7.4,
+   2.8
+  ],
+  "n": 1496,
+  "cases": 47
+ },
+ "both|detected|hipM": {
+  "walk": [
+   76.3,
+   7.8
+  ],
+  "stand": [
+   59.4,
+   0.5
+  ],
+  "any": [
+   89.8,
+   1.6
+  ],
+  "n": 139,
+  "cases": 48
+ },
+ "both|false alarms|hipM": {
+  "walk": [
+   3.3,
+   1.2
+  ],
+  "stand": [
+   3.5,
+   1.8
+  ],
+  "any": [
+   6.7,
+   2.2
+  ],
+  "n": 1496,
+  "cases": 47
+ },
+ "deck|deck_E|0": {
+  "level": 21020000000.0,
+  "modes": 3,
+  "wrist": [
+   94.1,
+   2.4
+  ],
+  "hip": [
+   79.3,
+   3.9
+  ]
+ },
+ "deck|deck_E|1": {
+  "level": 23500000000.0,
+  "modes": 3,
+  "wrist": [
+   91.3,
+   5.1
+  ],
+  "hip": [
+   67.8,
+   15.6
+  ]
+ },
+ "deck|deck_E|2": {
+  "level": 25740000000.0,
+  "modes": 3,
+  "wrist": [
+   91.8,
+   5.9
+  ],
+  "hip": [
+   78.2,
+   8.2
+  ]
+ },
+ "deck|deck_E|3": {
+  "level": 27810000000.0,
+  "modes": 3,
+  "wrist": [
+   82.3,
+   18.5
+  ],
+  "hip": [
+   59.5,
+   19.1
+  ]
+ },
+ "deck|deck_E|4": {
+  "level": 29730000000.0,
+  "modes": 3,
+  "wrist": [
+   93.2,
+   3.3
+  ],
+  "hip": [
+   74.0,
+   5.0
+  ]
+ },
+ "deck|deck_E|5": {
+  "level": null,
+  "modes": 3,
+  "wrist": [
+   93.0,
+   4.3
+  ],
+  "hip": [
+   67.0,
+   14.3
+  ]
+ },
+ "deck|deck_E|6": {
+  "level": 33230000000.0,
+  "modes": 3,
+  "wrist": [
+   91.7,
+   4.9
+  ],
+  "hip": [
+   80.6,
+   5.2
+  ]
+ },
+ "deck|deck_E|7": {
+  "level": 34680000000.0,
+  "modes": 3,
+  "wrist": [
+   74.2,
+   9.6
+  ],
+  "hip": [
+   66.2,
+   9.6
+  ]
+ },
+ "deck|deck_rho|0": {
+  "level": 1800.0,
+  "modes": 3,
+  "wrist": [
+   81.9,
+   16.7
+  ],
+  "hip": [
+   65.2,
+   14.3
+  ]
+ },
+ "deck|deck_rho|1": {
+  "level": 2300.0,
+  "modes": 3,
+  "wrist": [
+   84.1,
+   16.7
+  ],
+  "hip": [
+   67.7,
+   15.1
+  ]
+ },
+ "deck|deck_rho|2": {
+  "level": 2400.0,
+  "modes": 3,
+  "wrist": [
+   93.0,
+   4.3
+  ],
+  "hip": [
+   67.0,
+   14.3
+  ]
+ },
+ "deck|deck_rho|3": {
+  "level": 2500.0,
+  "modes": 3,
+  "wrist": [
+   90.1,
+   5.3
+  ],
+  "hip": [
+   70.6,
+   4.7
+  ]
+ },
+ "deck|deck_rho|4": {
+  "level": 7850.0,
+  "modes": 4,
+  "wrist": [
+   90.3,
+   3.5
+  ],
+  "hip": [
+   79.3,
+   7.1
+  ]
+ },
+ "deck|deck_W|0": {
+  "level": 2.0,
+  "modes": 2,
+  "wrist": [
+   82.1,
+   8.9
+  ],
+  "hip": [
+   74.2,
+   5.1
+  ]
+ },
+ "deck|deck_W|1": {
+  "level": 2.5,
+  "modes": 2,
+  "wrist": [
+   87.2,
+   3.1
+  ],
+  "hip": [
+   64.4,
+   17.0
+  ]
+ },
+ "deck|deck_W|2": {
+  "level": 3.0,
+  "modes": 3,
+  "wrist": [
+   93.0,
+   4.3
+  ],
+  "hip": [
+   67.0,
+   14.3
+  ]
+ },
+ "deck|deck_W|3": {
+  "level": 3.5,
+  "modes": 3,
+  "wrist": [
+   94.2,
+   2.4
+  ],
+  "hip": [
+   74.3,
+   9.4
+  ]
+ },
+ "deck|deck_W|4": {
+  "level": 4.0,
+  "modes": 3,
+  "wrist": [
+   88.6,
+   5.9
+  ],
+  "hip": [
+   71.0,
+   11.1
+  ]
+ },
+ "deck|deck_t|0": {
+  "level": 0.12,
+  "modes": 4,
+  "wrist": [
+   88.8,
+   6.4
+  ],
+  "hip": [
+   75.0,
+   4.6
+  ]
+ },
+ "deck|deck_t|1": {
+  "level": 0.15,
+  "modes": 4,
+  "wrist": [
+   88.9,
+   5.5
+  ],
+  "hip": [
+   75.1,
+   6.2
+  ]
+ },
+ "deck|deck_t|2": {
+  "level": 0.2,
+  "modes": 3,
+  "wrist": [
+   93.0,
+   4.3
+  ],
+  "hip": [
+   67.0,
+   14.3
+  ]
+ },
+ "deck|deck_t|3": {
+  "level": 0.24,
+  "modes": 3,
+  "wrist": [
+   82.1,
+   9.0
+  ],
+  "hip": [
+   62.9,
+   12.8
+  ]
+ },
+ "deck|deck_t|4": {
+  "level": 0.3,
+  "modes": 3,
+  "wrist": [
+   93.8,
+   6.8
+  ],
+  "hip": [
+   84.6,
+   9.5
+  ]
+ },
+ "deck|deck_L|0": {
+  "level": 8.0,
+  "modes": 1,
+  "wrist": [
+   99.8,
+   0.0
+  ],
+  "hip": [
+   99.4,
+   0.1
+  ]
+ },
+ "deck|deck_L|1": {
+  "level": 10.5,
+  "modes": 3,
+  "wrist": [
+   96.1,
+   3.5
+  ],
+  "hip": [
+   79.5,
+   21.2
+  ]
+ },
+ "deck|deck_L|2": {
+  "level": 14.0,
+  "modes": 3,
+  "wrist": [
+   93.0,
+   4.3
+  ],
+  "hip": [
+   67.0,
+   14.3
+  ]
+ },
+ "deck|deck_L|3": {
+  "level": 18.0,
+  "modes": 2,
+  "wrist": [
+   88.0,
+   5.0
+  ],
+  "hip": [
+   85.8,
+   4.3
+  ]
+ },
+ "deck|deck_L|4": {
+  "level": 24.0,
+  "modes": 3,
+  "wrist": [
+   83.2,
+   4.6
+  ],
+  "hip": [
+   61.6,
+   13.6
+  ]
+ },
+ "deck|sec_I_set|0": {
+  "level": 0.0007192479034367999,
+  "modes": 5,
+  "wrist": [
+   61.0,
+   15.0
+  ],
+  "hip": [
+   52.2,
+   7.7
+  ]
+ },
+ "deck|sec_I_set|1": {
+  "level": 0.0024274616740991993,
+  "modes": 3,
+  "wrist": [
+   93.0,
+   4.3
+  ],
+  "hip": [
+   67.0,
+   14.3
+  ]
+ },
+ "deck|sec_I_set|2": {
+  "level": 0.0064732311309311985,
+  "modes": 2,
+  "wrist": [
+   98.4,
+   1.2
+  ],
+  "hip": [
+   88.4,
+   2.1
+  ]
+ },
+ "deck|sec_I_set|3": {
+  "level": 0.011238248491199998,
+  "modes": 2,
+  "wrist": [
+   95.9,
+   4.6
+  ],
+  "hip": [
+   92.4,
+   4.1
+  ]
+ },
+ "deck|sec_I_set|4": {
+  "level": 0.019419693392793595,
+  "modes": 1,
+  "wrist": [
+   99.4,
+   0.2
+  ],
+  "hip": [
+   96.2,
+   1.3
+  ]
+ }
+}

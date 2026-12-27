@@ -1,0 +1,28 @@
+in place (1.4 Hz cadence) walking leg 20 kN/m
+   5.0 Hz  model hip 0.49 trunk 0.61 wrist 0.67 | measured L5 1.19 (0.36) | apparent mass model 0.56 measured 0.92
+  10.0 Hz  model hip 0.23 trunk 0.24 wrist 0.35 | measured L5 0.55 (0.11) | apparent mass model 0.22 measured 0.29
+  15.0 Hz  model hip 0.22 trunk 0.15 wrist 0.26 | measured L5 0.26 (0.11) | apparent mass model 0.15 measured 0.21
+  20.0 Hz  model hip 0.21 trunk 0.12 wrist 0.15 | measured L5 0.12 (0.05) | apparent mass model 0.12 measured 0.13
+  25.0 Hz  model hip 0.19 trunk 0.10 wrist 0.08 | measured L5 0.09 (0.04) | apparent mass model 0.10 measured 0.08
+  30.0 Hz  model hip 0.18 trunk 0.08 wrist 0.05 | measured L5 0.07 (0.05) | apparent mass model 0.09 measured 0.07
+in place (1.4 Hz cadence) stiff leg 160 kN/m
+   5.0 Hz  model hip 1.12 trunk 1.40 wrist 1.55 | measured L5 1.19 (0.36) | apparent mass model 1.30 measured 0.92
+  10.0 Hz  model hip 0.42 trunk 0.45 wrist 0.65 | measured L5 0.55 (0.11) | apparent mass model 0.41 measured 0.29
+  15.0 Hz  model hip 0.40 trunk 0.27 wrist 0.48 | measured L5 0.26 (0.11) | apparent mass model 0.27 measured 0.21
+  20.0 Hz  model hip 0.39 trunk 0.22 wrist 0.28 | measured L5 0.12 (0.05) | apparent mass model 0.22 measured 0.13
+  25.0 Hz  model hip 0.37 trunk 0.19 wrist 0.15 | measured L5 0.09 (0.04) | apparent mass model 0.20 measured 0.08
+  30.0 Hz  model hip 0.36 trunk 0.16 wrist 0.09 | measured L5 0.07 (0.05) | apparent mass model 0.18 measured 0.07
+treadmill (1.8 Hz cadence) walking leg 20 kN/m
+   2.0 Hz  model hip 1.46 trunk 1.54 wrist 1.57  | apparent mass model 1.51 measured 1.33
+   4.0 Hz  model hip 0.71 trunk 0.85 wrist 0.90  | apparent mass model 0.80 measured 0.90
+   6.0 Hz  model hip 0.36 trunk 0.46 wrist 0.53  | apparent mass model 0.42 measured 0.39
+   8.0 Hz  model hip 0.25 trunk 0.31 wrist 0.39  | apparent mass model 0.28 measured 0.25
+  10.0 Hz  model hip 0.22 trunk 0.23 wrist 0.33  | apparent mass model 0.21 measured 0.19
+  12.0 Hz  model hip 0.21 trunk 0.18 wrist 0.30  | apparent mass model 0.17 measured 0.15
+treadmill (1.8 Hz cadence) stiff leg 160 kN/m
+   2.0 Hz  model hip 1.17 trunk 1.23 wrist 1.25  | apparent mass model 1.21 measured 1.33
+   4.0 Hz  model hip 1.44 trunk 1.71 wrist 1.82  | apparent mass model 1.61 measured 0.90
+   6.0 Hz  model hip 0.81 trunk 1.03 wrist 1.19  | apparent mass model 0.94 measured 0.39
+   8.0 Hz  model hip 0.50 trunk 0.62 wrist 0.79  | apparent mass model 0.56 measured 0.25
+  10.0 Hz  model hip 0.41 trunk 0.44 wrist 0.63  | apparent mass model 0.40 measured 0.19
+  12.0 Hz  model hip 0.39 trunk 0.34 wrist 0.56  | apparent mass model 0.32 measured 0.15

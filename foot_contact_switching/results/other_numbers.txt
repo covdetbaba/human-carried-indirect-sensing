@@ -1,0 +1,27 @@
+1. vertical deck acceleration under the feet (rms) and mean wrist index between 2.5 and 20 Hz
+   force       (10.0, 10.0, 10.0)  0.3-50 Hz 0.043 m/s2  2.5-50 Hz 0.011 m/s2  wrist index 32.4
+   force       (30.0, 30.0, 30.0)  0.3-50 Hz 0.045 m/s2  2.5-50 Hz 0.017 m/s2  wrist index 39.8
+   force       (60.0, 60.0, 60.0)  0.3-50 Hz 0.053 m/s2  2.5-50 Hz 0.032 m/s2  wrist index 59.5
+   force       (90.0, 90.0, 90.0)  0.3-50 Hz 0.063 m/s2  2.5-50 Hz 0.046 m/s2  wrist index 78.8
+   force    (120.0, 120.0, 120.0)  0.3-50 Hz 0.075 m/s2  2.5-50 Hz 0.061 m/s2  wrist index 86.6
+   force    (150.0, 150.0, 150.0)  0.3-50 Hz 0.089 m/s2  2.5-50 Hz 0.076 m/s2  wrist index 92.4
+   force    (300.0, 300.0, 300.0)  0.3-50 Hz 0.160 m/s2  2.5-50 Hz 0.151 m/s2  wrist index 89.9
+   force    (600.0, 600.0, 600.0)  0.3-50 Hz 0.312 m/s2  2.5-50 Hz 0.302 m/s2  wrist index 93.0
+   force    (800.0, 800.0, 800.0)  0.3-50 Hz 0.414 m/s2  2.5-50 Hz 0.402 m/s2  wrist index 93.0
+   force    (900.0, 900.0, 900.0)  0.3-50 Hz 0.465 m/s2  2.5-50 Hz 0.452 m/s2  wrist index 93.0
+2. copies of T1 at the hip against walking speed, and ordinary transmissibility at T1
+   0.5 m/s  stride 0.775 Hz  copies / unshifted power 1.04
+   1.0 m/s  stride 0.887 Hz  copies / unshifted power 1.28
+   1.5 m/s  stride 1.000 Hz  copies / unshifted power 1.55
+   2.0 m/s  stride 1.113 Hz  copies / unshifted power 1.78
+   2.5 m/s  stride 1.225 Hz  copies / unshifted power 1.86
+   transmissibility at the wrist 0.291
+   transmissibility at the hip 0.206
+3. reduction of a computed peak by the Hann window (bias error)
+   B1  crossing of 7.83 s 58%   window of 30 s 17%
+   B2  crossing of 7.83 s 16%   window of 30 s 2%
+   T1  crossing of 7.83 s 4%   window of 30 s 0%
+   B3  crossing of 7.83 s 1%   window of 30 s 0%
+4. apparent mass of the standing model: resonance on two legs and on one leg, vertical leg stiffness 160 kN/m
+   2 leg(s): 5.57 Hz
+   1 leg(s): 3.74 Hz

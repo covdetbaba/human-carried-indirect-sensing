@@ -52,7 +52,7 @@ The explorer shows three graphs: the deck, the smartwatch and the smartphone. Fo
 | Page | Content |
 |---|---|
 | [Explorer, walking](https://covdetbaba.github.io/human-carried-indirect-sensing/explorer-walking.html) | The page covers 10 parameters, with every pair stored. It shows the spectra, the mode selection, the mode shapes, the gait lines and the observability index. |
-| [Explorer, standing](https://covdetbaba.github.io/human-carried-indirect-sensing/explorer-standing.html) | The same content for a person standing at mid-span, with two differences. The page covers 9 parameters, because the walking speed does not apply, and every pair is stored. The lines of the person are the body modes only. |
+| [Explorer, standing](https://covdetbaba.github.io/human-carried-indirect-sensing/explorer-standing.html) | The same content for a person standing at mid-span, with two differences. The page covers 9 parameters, because the walking speed does not apply, and every pair is stored. The lines of the person are the body modes only. The leg is that of the walking person, so the page does not match the standing results of the study in Section 5. |
 | [Animations](https://covdetbaba.github.io/human-carried-indirect-sensing/walk-2d.html) | The walking and standing cases in side view and in 3D. |
 
 ## 4. Usage
@@ -82,7 +82,13 @@ python3 explorer.py               # run the whole walking study again (long)
 python3 animations.py             # rebuild the animation pages and the GIF
 ```
 
-## 5. Repository contents
+## 5. Foot-contact switching study
+
+The folder [`foot_contact_switching/`](foot_contact_switching) contains the scripts, the simulated spectra and the computed values of the paper "Foot-Contact Switching Blurs Structural Modes in Human-Carried Vibration Records: A Numerical Study of Sensor Placement" by Jovdat Babazade and Furkan Lüleci. The study uses the model in `src/` and examines why a deck mode that is clear at the wrist of a walking person can be blurred at the hip. It repeats the walking cases with the contact of each foot held constant, compares the spectra with linear time-periodic theory and sets detection thresholds for a false-alarm rate of 5 %. The [description of the folder](foot_contact_switching/README.md) explains how the numbers, the tables and the figures of the paper are computed.
+
+**Standing leg.** The standing cases of this study use a vertical leg stiffness of 160 kN/m and a damping of 3960 N s/m, which reproduce the published resonance of standing people. The stored standing configurations and the standing explorer still use the leg of the walking person (20 kN/m and 1400 N s/m).
+
+## 6. Repository contents
 
 | File | Role |
 |---|---|
@@ -94,5 +100,6 @@ python3 animations.py             # rebuild the animation pages and the GIF
 | `src/sheet_style.py` | Defines the page style. |
 | `data/explorer_walking.json` | 1207 stored walking configurations, with their curves, deck modes, gait lines and observability index. |
 | `data/explorer_standing.json` | 1015 stored standing configurations. |
+| `foot_contact_switching/` | Scripts, simulated spectra and results of the study in Section 5. |
 
 © 2026 Jovdat Babazade and Furkan Lüleci. All rights reserved.

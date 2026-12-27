@@ -1,0 +1,138 @@
+A. index (mean and 95% confidence interval of five realizations) and detected modes (%), bending and torsional modes from 2.5 to 20 Hz
+damping ratio 0.002 | walk switch wrist 99.4+-0.1 (100%) | walk switch hip 94.1+-2.3 (100%) | walk switch trunk 98.8+-1.8 (100%) | walk switch two hips 98.8+-1.8 (100%) | walk mean wrist 99.6+-0.1 (100%) | walk mean hip 99.4+-0.1 (100%) | stand switch wrist 69.9+-4.5 (67%) | stand switch hip 70.0+-4.6 (67%) | stand switch trunk 70.1+-4.7 (67%) | stand switch two hips 70.0+-4.6 (67%)
+damping ratio 0.01 | walk switch wrist 97.7+-0.8 (100%) | walk switch hip 88.8+-2.1 (100%) | walk switch trunk 97.8+-0.7 (100%) | walk switch two hips 97.9+-0.6 (100%) | walk mean wrist 98.2+-0.7 (100%) | walk mean hip 98.1+-0.6 (100%) | stand switch wrist 69.2+-7.9 (67%) | stand switch hip 70.3+-7.0 (67%) | stand switch trunk 70.8+-7.5 (67%) | stand switch two hips 70.5+-7.1 (67%)
+damping ratio 0.02 | walk switch wrist 93.0+-4.3 (93%) | walk switch hip 67.0+-14.3 (47%) | walk switch trunk 93.4+-4.2 (93%) | walk switch two hips 89.6+-10.3 (87%) | walk mean wrist 93.7+-4.4 (93%) | walk mean hip 89.7+-11.1 (87%) | stand switch wrist 71.4+-6.7 (73%) | stand switch hip 68.3+-6.3 (67%) | stand switch trunk 67.6+-4.9 (67%) | stand switch two hips 68.6+-6.6 (67%)
+damping ratio 0.03 | walk switch wrist 83.1+-12.8 (87%) | walk switch hip 68.4+-13.4 (47%) | walk switch trunk 83.5+-13.4 (87%) | walk switch two hips 83.8+-13.4 (87%) | walk mean wrist 82.7+-13.3 (80%) | walk mean hip 83.6+-13.5 (80%) | stand switch wrist 63.5+-7.8 (67%) | stand switch hip 63.6+-12.7 (67%) | stand switch trunk 62.3+-10.7 (67%) | stand switch two hips 63.6+-12.8 (67%)
+damping ratio 0.06 | walk switch wrist 79.2+-11.9 (70%) | walk switch hip 51.0+-17.6 (30%) | walk switch trunk 78.1+-12.2 (70%) | walk switch two hips 72.8+-10.2 (50%) | walk mean wrist 78.1+-10.1 (60%) | walk mean hip 73.4+-10.9 (40%) | stand switch wrist 51.1+-10.0 (50%) | stand switch hip 43.1+-17.6 (40%) | stand switch trunk 50.3+-9.2 (50%) | stand switch two hips 46.0+-10.7 (50%)
+shaker force 10.0 | walk switch wrist 32.4+-16.5 (7%) | walk switch hip 35.0+-19.2 (7%) | walk switch trunk 20.8+-15.2 (7%) | walk switch two hips 31.9+-14.9 (0%) | walk mean wrist 54.3+-12.4 (33%) | walk mean hip 47.6+-12.4 (7%) | stand switch wrist 59.3+-2.7 (67%) | stand switch hip 56.7+-4.6 (67%) | stand switch trunk 52.3+-4.4 (67%) | stand switch two hips 61.3+-6.8 (67%)
+shaker force 30.0 | walk switch wrist 39.8+-21.4 (20%) | walk switch hip 32.1+-20.2 (7%) | walk switch trunk 37.4+-19.8 (13%) | walk switch two hips 40.2+-28.5 (33%) | walk mean wrist 76.9+-14.7 (67%) | walk mean hip 72.6+-16.7 (60%) | stand switch wrist 68.8+-5.5 (67%) | stand switch hip 62.3+-3.6 (67%) | stand switch trunk 60.2+-3.0 (67%) | stand switch two hips 63.2+-4.4 (67%)
+shaker force 60.0 | walk switch wrist 59.5+-21.5 (53%) | walk switch hip 46.1+-28.6 (13%) | walk switch trunk 58.8+-23.7 (27%) | walk switch two hips 59.6+-26.9 (47%) | walk mean wrist 90.1+-2.5 (100%) | walk mean hip 88.0+-4.5 (93%) | stand switch wrist 68.6+-8.0 (67%) | stand switch hip 63.7+-3.0 (67%) | stand switch trunk 63.5+-3.3 (67%) | stand switch two hips 64.2+-4.0 (67%)
+shaker force 90.0 | walk switch wrist 78.8+-15.4 (80%) | walk switch hip 62.2+-17.6 (27%) | walk switch trunk 71.1+-14.5 (67%) | walk switch two hips 74.5+-21.7 (67%) | walk mean wrist 92.1+-2.6 (100%) | walk mean hip 87.3+-10.0 (87%) | stand switch wrist 68.0+-7.5 (67%) | stand switch hip 64.8+-4.0 (67%) | stand switch trunk 64.2+-4.5 (67%) | stand switch two hips 66.2+-3.4 (67%)
+shaker force 120.0 | walk switch wrist 86.6+-13.6 (93%) | walk switch hip 65.2+-16.3 (47%) | walk switch trunk 84.3+-14.2 (93%) | walk switch two hips 81.9+-26.7 (80%) | walk mean wrist 93.0+-2.6 (100%) | walk mean hip 88.4+-10.0 (87%) | stand switch wrist 68.9+-7.3 (67%) | stand switch hip 67.0+-4.1 (67%) | stand switch trunk 65.8+-3.1 (67%) | stand switch two hips 67.1+-4.3 (67%)
+shaker force 150.0 | walk switch wrist 92.4+-2.5 (100%) | walk switch hip 68.5+-10.6 (53%) | walk switch trunk 91.7+-2.4 (100%) | walk switch two hips 89.0+-9.0 (87%) | walk mean wrist 93.5+-2.7 (100%) | walk mean hip 89.1+-10.0 (87%) | stand switch wrist 68.9+-7.3 (67%) | stand switch hip 67.3+-4.7 (67%) | stand switch trunk 66.7+-3.8 (67%) | stand switch two hips 67.4+-4.5 (67%)
+shaker force 300.0 | walk switch wrist 89.9+-9.2 (93%) | walk switch hip 68.9+-12.1 (53%) | walk switch trunk 92.8+-4.1 (93%) | walk switch two hips 89.6+-9.9 (87%) | walk mean wrist 94.2+-2.9 (100%) | walk mean hip 89.5+-11.1 (87%) | stand switch wrist 69.1+-7.5 (67%) | stand switch hip 68.7+-4.2 (67%) | stand switch trunk 66.8+-3.9 (67%) | stand switch two hips 67.4+-4.6 (67%)
+shaker force 600.0 | walk switch wrist 93.0+-4.3 (93%) | walk switch hip 66.9+-14.7 (47%) | walk switch trunk 93.3+-4.2 (93%) | walk switch two hips 89.6+-10.2 (87%) | walk mean wrist 93.6+-4.4 (93%) | walk mean hip 89.8+-10.8 (87%) | stand switch wrist 71.2+-6.6 (73%) | stand switch hip 68.3+-6.3 (67%) | stand switch trunk 67.6+-5.0 (67%) | stand switch two hips 68.5+-6.4 (67%)
+shaker force 800.0 | walk switch wrist 93.0+-4.3 (93%) | walk switch hip 67.0+-14.3 (47%) | walk switch trunk 93.4+-4.2 (93%) | walk switch two hips 89.6+-10.3 (87%) | walk mean wrist 93.7+-4.4 (93%) | walk mean hip 89.7+-11.1 (87%) | stand switch wrist 71.4+-6.7 (73%) | stand switch hip 68.3+-6.3 (67%) | stand switch trunk 67.6+-4.9 (67%) | stand switch two hips 68.6+-6.6 (67%)
+shaker force 900.0 | walk switch wrist 93.0+-4.4 (93%) | walk switch hip 68.7+-12.1 (47%) | walk switch trunk 93.4+-4.2 (93%) | walk switch two hips 89.6+-10.3 (87%) | walk mean wrist 93.7+-4.4 (93%) | walk mean hip 89.7+-11.1 (87%) | stand switch wrist 71.4+-6.7 (73%) | stand switch hip 68.3+-6.3 (67%) | stand switch trunk 67.6+-4.9 (67%) | stand switch two hips 68.6+-6.6 (67%)
+sensor noise 20.0 | walk switch wrist 93.0+-4.4 (93%) | walk switch hip 67.5+-14.7 (47%) | walk switch trunk 93.4+-4.3 (93%) | walk switch two hips 89.6+-10.3 (87%) | walk mean wrist 93.7+-4.4 (93%) | walk mean hip 89.6+-11.5 (87%) | stand switch wrist 71.2+-6.7 (73%) | stand switch hip 68.6+-6.6 (67%) | stand switch trunk 67.5+-4.8 (67%) | stand switch two hips 68.7+-6.6 (67%)
+sensor noise 75.0 | walk switch wrist 93.0+-4.3 (93%) | walk switch hip 67.0+-14.3 (47%) | walk switch trunk 93.4+-4.2 (93%) | walk switch two hips 89.6+-10.3 (87%) | walk mean wrist 93.7+-4.4 (93%) | walk mean hip 89.7+-11.1 (87%) | stand switch wrist 71.4+-6.7 (73%) | stand switch hip 68.3+-6.3 (67%) | stand switch trunk 67.6+-4.9 (67%) | stand switch two hips 68.6+-6.6 (67%)
+sensor noise 80.0 | walk switch wrist 93.0+-4.3 (93%) | walk switch hip 66.9+-14.5 (47%) | walk switch trunk 93.3+-4.2 (93%) | walk switch two hips 89.6+-10.3 (87%) | walk mean wrist 93.7+-4.4 (93%) | walk mean hip 89.7+-11.1 (87%) | stand switch wrist 71.3+-6.6 (73%) | stand switch hip 68.3+-6.2 (67%) | stand switch trunk 67.6+-4.9 (67%) | stand switch two hips 68.6+-6.6 (67%)
+sensor noise 320.0 | walk switch wrist 93.2+-2.8 (100%) | walk switch hip 67.8+-11.5 (47%) | walk switch trunk 92.8+-2.6 (100%) | walk switch two hips 89.4+-10.1 (87%) | walk mean wrist 94.0+-2.9 (100%) | walk mean hip 89.3+-11.0 (87%) | stand switch wrist 67.1+-4.9 (67%) | stand switch hip 67.4+-4.7 (67%) | stand switch trunk 66.4+-3.8 (67%) | stand switch two hips 66.6+-4.6 (67%)
+sensor noise 1280.0 | walk switch wrist 82.2+-9.3 (73%) | walk switch hip 63.6+-7.9 (47%) | walk switch trunk 73.4+-6.3 (67%) | walk switch two hips 84.5+-7.8 (87%) | walk mean wrist 89.4+-2.3 (87%) | walk mean hip 82.6+-8.6 (80%) | stand switch wrist 66.4+-6.5 (67%) | stand switch hip 63.2+-2.1 (67%) | stand switch trunk 61.8+-1.6 (67%) | stand switch two hips 63.2+-3.9 (67%)
+sensor noise 5120.0 | walk switch wrist 39.3+-8.9 (0%) | walk switch hip 27.1+-9.5 (0%) | walk switch trunk 23.6+-4.4 (0%) | walk switch two hips 40.9+-10.3 (0%) | walk mean wrist 49.5+-8.8 (20%) | walk mean hip 35.5+-10.8 (0%) | stand switch wrist 61.4+-5.0 (67%) | stand switch hip 56.7+-2.4 (67%) | stand switch trunk 54.1+-3.4 (67%) | stand switch two hips 61.9+-1.5 (67%)
+sensor noise 20480.0 | walk switch wrist 6.0+-4.0 (0%) | walk switch hip 6.8+-2.1 (0%) | walk switch trunk 5.2+-2.6 (0%) | walk switch two hips 5.9+-6.1 (0%) | walk mean wrist 9.3+-4.8 (0%) | walk mean hip 8.2+-3.4 (0%) | stand switch wrist 30.8+-2.6 (33%) | stand switch hip 24.1+-3.8 (0%) | stand switch trunk 14.9+-4.4 (0%) | stand switch two hips 33.6+-4.6 (33%)
+sensor noise 81920.0 | walk switch wrist 2.8+-4.5 (0%) | walk switch hip 2.2+-2.3 (0%) | walk switch trunk 0.6+-1.7 (0%) | walk switch two hips 2.0+-2.0 (0%) | walk mean wrist 2.9+-4.7 (0%) | walk mean hip 2.5+-1.9 (0%) | stand switch wrist 6.0+-3.0 (0%) | stand switch hip 4.5+-1.4 (0%) | stand switch trunk 2.6+-1.7 (0%) | stand switch two hips 7.7+-3.6 (0%)
+
+B. loss at the hip caused by switching, by damping ratio
+0.002 [5.25, 2.19]
+0.01 [9.33, 1.83]
+0.02 [22.75, 10.42]
+0.03 [15.18, 16.88]
+0.06 [22.36, 7.73]
+
+C. modes at weak vibration (shaker force of 10, 30, and 60 N): index and detected share
+10.0 B2 walk switch wrist 17 (0%) | walk switch hip 25 (20%) | walk mean wrist 22 (0%) | walk mean hip 19 (0%) | stand switch wrist 14 (0%) | stand switch hip 4 (0%)
+10.0 T1 walk switch wrist 27 (20%) | walk switch hip 21 (0%) | walk mean wrist 84 (100%) | walk mean hip 73 (20%) | stand switch wrist 92 (100%) | stand switch hip 88 (100%)
+10.0 B3 walk switch wrist 54 (0%) | walk switch hip 59 (0%) | walk mean wrist 57 (0%) | walk mean hip 51 (0%) | stand switch wrist 72 (100%) | stand switch hip 78 (100%)
+30.0 B2 walk switch wrist 17 (0%) | walk switch hip 18 (20%) | walk mean wrist 68 (60%) | walk mean hip 65 (60%) | stand switch wrist 23 (0%) | stand switch hip 5 (0%)
+30.0 T1 walk switch wrist 36 (40%) | walk switch hip 26 (0%) | walk mean wrist 91 (100%) | walk mean hip 85 (100%) | stand switch wrist 96 (100%) | stand switch hip 95 (100%)
+30.0 B3 walk switch wrist 66 (20%) | walk switch hip 52 (0%) | walk mean wrist 72 (40%) | walk mean hip 68 (20%) | stand switch wrist 88 (100%) | stand switch hip 87 (100%)
+60.0 B2 walk switch wrist 35 (0%) | walk switch hip 31 (20%) | walk mean wrist 93 (100%) | walk mean hip 91 (100%) | stand switch wrist 21 (0%) | stand switch hip 5 (0%)
+60.0 T1 walk switch wrist 64 (60%) | walk switch hip 51 (20%) | walk mean wrist 95 (100%) | walk mean hip 92 (100%) | stand switch wrist 97 (100%) | stand switch hip 96 (100%)
+60.0 B3 walk switch wrist 79 (100%) | walk switch hip 57 (0%) | walk mean wrist 82 (100%) | walk mean hip 81 (80%) | stand switch wrist 89 (100%) | stand switch hip 90 (100%)
+120.0 B2 walk switch wrist 80 (80%) | walk switch hip 73 (80%) | walk mean wrist 97 (100%) | walk mean hip 96 (100%) | stand switch wrist 20 (0%) | stand switch hip 15 (0%)
+120.0 T1 walk switch wrist 95 (100%) | walk switch hip 68 (60%) | walk mean wrist 96 (100%) | walk mean hip 84 (80%) | stand switch wrist 97 (100%) | stand switch hip 96 (100%)
+120.0 B3 walk switch wrist 85 (100%) | walk switch hip 54 (0%) | walk mean wrist 86 (100%) | walk mean hip 85 (80%) | stand switch wrist 90 (100%) | stand switch hip 90 (100%)
+800.0 B2 walk switch wrist 98 (100%) | walk switch hip 85 (100%) | walk mean wrist 99 (100%) | walk mean hip 98 (100%) | stand switch wrist 27 (20%) | stand switch hip 19 (0%)
+800.0 T1 walk switch wrist 96 (100%) | walk switch hip 61 (40%) | walk mean wrist 97 (100%) | walk mean hip 84 (80%) | stand switch wrist 97 (100%) | stand switch hip 96 (100%)
+800.0 B3 walk switch wrist 85 (80%) | walk switch hip 54 (0%) | walk mean wrist 86 (80%) | walk mean hip 87 (80%) | stand switch wrist 90 (100%) | stand switch hip 90 (100%)
+
+D. deck motion by shaker force (from the records with average contact): power relative to 800 N (dB) and root mean square under the feet (m/s2)
+10.0 {'B1': -7.7, 'B2': -29.3, 'T1': -30.3, 'B3': -30.6} shaker force alone -38.1 rms 0.3-50 Hz 0.043, 2.5-50 Hz 0.011
+30.0 {'B1': -7.6, 'B2': -25.9, 'T1': -26.6, 'B3': -26.6} shaker force alone -28.5 rms 0.3-50 Hz 0.045, 2.5-50 Hz 0.017
+60.0 {'B1': -7.5, 'B2': -21.5, 'T1': -22.0, 'B3': -21.9} shaker force alone -22.5 rms 0.3-50 Hz 0.053, 2.5-50 Hz 0.032
+90.0 {'B1': -7.4, 'B2': -18.5, 'T1': -18.7, 'B3': -18.7} shaker force alone -19.0 rms 0.3-50 Hz 0.063, 2.5-50 Hz 0.046
+120.0 {'B1': -7.2, 'B2': -16.2, 'T1': -16.4, 'B3': -16.3} shaker force alone -16.5 rms 0.3-50 Hz 0.075, 2.5-50 Hz 0.061
+150.0 {'B1': -6.9, 'B2': -14.4, 'T1': -14.5, 'B3': -14.4} shaker force alone -14.5 rms 0.3-50 Hz 0.089, 2.5-50 Hz 0.076
+300.0 {'B1': -5.4, 'B2': -8.5, 'T1': -8.5, 'B3': -8.5} shaker force alone -8.5 rms 0.3-50 Hz 0.160, 2.5-50 Hz 0.151
+600.0 {'B1': -1.9, 'B2': -2.5, 'T1': -2.5, 'B3': -2.5} shaker force alone -2.5 rms 0.3-50 Hz 0.312, 2.5-50 Hz 0.302
+800.0 {'B1': 0.0, 'B2': 0.0, 'T1': 0.0, 'B3': 0.0} shaker force alone 0.0 rms 0.3-50 Hz 0.414, 2.5-50 Hz 0.402
+900.0 {'B1': 0.9, 'B2': 1.0, 'T1': 1.0, 'B3': 1.0} shaker force alone 1.0 rms 0.3-50 Hz 0.465, 2.5-50 Hz 0.452
+
+E. predicted sources of the power in the half-power band of each mode (theory, copies up to order 14)
+10.0 wrist {'B2': {'unshifted': 87, 'first_mode': 2, 'others': 0, 'noise': 11, 'diff_db': -0.5}, 'T1': {'unshifted': 23, 'first_mode': 67, 'others': 1, 'noise': 9, 'diff_db': 1.2}, 'B3': {'unshifted': 38, 'first_mode': 18, 'others': 2, 'noise': 43, 'diff_db': 0.1}}
+10.0 hip {'B2': {'unshifted': 13, 'first_mode': 70, 'others': 13, 'noise': 4, 'diff_db': -1.2}, 'T1': {'unshifted': 19, 'first_mode': 59, 'others': 6, 'noise': 15, 'diff_db': 0.8}, 'B3': {'unshifted': 30, 'first_mode': 14, 'others': 16, 'noise': 40, 'diff_db': -0.6}}
+30.0 wrist {'B2': {'unshifted': 93, 'first_mode': 1, 'others': 0, 'noise': 6, 'diff_db': -0.4}, 'T1': {'unshifted': 41, 'first_mode': 52, 'others': 1, 'noise': 7, 'diff_db': 0.9}, 'B3': {'unshifted': 60, 'first_mode': 11, 'others': 2, 'noise': 27, 'diff_db': 0.0}}
+30.0 hip {'B2': {'unshifted': 25, 'first_mode': 60, 'others': 11, 'noise': 4, 'diff_db': -1.1}, 'T1': {'unshifted': 34, 'first_mode': 43, 'others': 12, 'noise': 11, 'diff_db': 0.5}, 'B3': {'unshifted': 44, 'first_mode': 8, 'others': 25, 'noise': 23, 'diff_db': -0.4}}
+60.0 wrist {'B2': {'unshifted': 97, 'first_mode': 0, 'others': 0, 'noise': 2, 'diff_db': -0.3}, 'T1': {'unshifted': 67, 'first_mode': 29, 'others': 1, 'noise': 4, 'diff_db': 0.4}, 'B3': {'unshifted': 81, 'first_mode': 5, 'others': 2, 'noise': 12, 'diff_db': -0.0}}
+60.0 hip {'B2': {'unshifted': 48, 'first_mode': 40, 'others': 9, 'noise': 3, 'diff_db': -0.8}, 'T1': {'unshifted': 53, 'first_mode': 22, 'others': 19, 'noise': 6, 'diff_db': 0.3}, 'B3': {'unshifted': 54, 'first_mode': 3, 'others': 33, 'noise': 10, 'diff_db': -0.2}}
+120.0 wrist {'B2': {'unshifted': 99, 'first_mode': 0, 'others': 0, 'noise': 1, 'diff_db': -0.2}, 'T1': {'unshifted': 87, 'first_mode': 11, 'others': 1, 'noise': 1, 'diff_db': 0.1}, 'B3': {'unshifted': 93, 'first_mode': 2, 'others': 2, 'noise': 4, 'diff_db': -0.0}}
+120.0 hip {'B2': {'unshifted': 74, 'first_mode': 19, 'others': 7, 'noise': 1, 'diff_db': -0.5}, 'T1': {'unshifted': 66, 'first_mode': 8, 'others': 24, 'noise': 2, 'diff_db': 0.1}, 'B3': {'unshifted': 59, 'first_mode': 1, 'others': 37, 'noise': 3, 'diff_db': -0.0}}
+800.0 wrist {'B2': {'unshifted': 100, 'first_mode': 0, 'others': 0, 'noise': 0, 'diff_db': -0.1}, 'T1': {'unshifted': 99, 'first_mode': 1, 'others': 0, 'noise': 0, 'diff_db': -0.0}, 'B3': {'unshifted': 98, 'first_mode': 0, 'others': 2, 'noise': 0, 'diff_db': -0.0}}
+800.0 hip {'B2': {'unshifted': 93, 'first_mode': 1, 'others': 5, 'noise': 0, 'diff_db': -0.1}, 'T1': {'unshifted': 73, 'first_mode': 1, 'others': 26, 'noise': 0, 'diff_db': 0.0}, 'B3': {'unshifted': 61, 'first_mode': 0, 'others': 38, 'noise': 0, 'diff_db': 0.0}}
+
+F. index of the baseline deck by mode
+B1 walk switch wrist 100+-0 | walk switch hip 100+-0 | walk switch trunk 100+-0 | walk switch two hips 100+-0 | walk mean wrist 100+-0 | walk mean hip 100+-0 | stand switch wrist 99+-0 | stand switch hip 99+-0 | stand switch trunk 99+-0 | stand switch two hips 99+-0
+B2 walk switch wrist 98+-1 | walk switch hip 85+-3 | walk switch trunk 98+-1 | walk switch two hips 98+-1 | walk mean wrist 99+-0 | walk mean hip 98+-0 | stand switch wrist 27+-24 | stand switch hip 19+-25 | stand switch trunk 17+-22 | stand switch two hips 20+-26
+T1 walk switch wrist 96+-2 | walk switch hip 61+-41 | walk switch trunk 97+-1 | walk switch two hips 84+-33 | walk mean wrist 97+-1 | walk mean hip 84+-34 | stand switch wrist 97+-0 | stand switch hip 96+-0 | stand switch trunk 97+-0 | stand switch two hips 96+-0
+B3 walk switch wrist 85+-13 | walk switch hip 54+-24 | walk switch trunk 86+-12 | walk switch two hips 87+-12 | walk mean wrist 86+-13 | walk mean hip 87+-12 | stand switch wrist 90+-5 | stand switch hip 90+-8 | stand switch trunk 89+-8 | stand switch two hips 90+-8
+L1 walk switch wrist 3+-4 | walk switch hip 47+-39 | walk switch trunk 24+-13 | walk switch two hips 65+-24 | walk mean wrist 3+-4 | walk mean hip 64+-26 | stand switch wrist 1+-2 | stand switch hip 76+-14 | stand switch trunk 19+-8 | stand switch two hips 77+-14
+T2 walk switch wrist 52+-13 | walk switch hip 62+-16 | walk switch trunk 62+-19 | walk switch two hips 71+-13 | walk mean wrist 49+-12 | walk mean hip 58+-22 | stand switch wrist 33+-6 | stand switch hip 39+-4 | stand switch trunk 36+-5 | stand switch two hips 40+-5
+T3 walk switch wrist 35+-10 | walk switch hip 38+-30 | walk switch trunk 39+-10 | walk switch two hips 48+-7 | walk mean wrist 39+-13 | walk mean hip 43+-12 | stand switch wrist 25+-9 | stand switch hip 31+-9 | stand switch trunk 29+-8 | stand switch two hips 31+-9
+
+G. share of mode-free frequencies above the threshold (%), by shaker force
+10.0 walk switch wrist 7.1 | walk switch hip 14.3 | walk switch trunk 5.7 | walk switch two hips 8.6 | walk mean wrist 5.7 | walk mean hip 7.1 | stand switch wrist 0.0 | stand switch hip 0.0 | stand switch trunk 0.0 | stand switch two hips 0.0
+30.0 walk switch wrist 5.0 | walk switch hip 12.9 | walk switch trunk 5.0 | walk switch two hips 5.7 | walk mean wrist 6.4 | walk mean hip 6.4 | stand switch wrist 0.0 | stand switch hip 0.0 | stand switch trunk 0.0 | stand switch two hips 0.0
+60.0 walk switch wrist 4.3 | walk switch hip 10.7 | walk switch trunk 4.3 | walk switch two hips 3.6 | walk mean wrist 3.6 | walk mean hip 3.6 | stand switch wrist 1.4 | stand switch hip 0.0 | stand switch trunk 2.8 | stand switch two hips 1.4
+90.0 walk switch wrist 3.6 | walk switch hip 8.6 | walk switch trunk 3.6 | walk switch two hips 3.6 | walk mean wrist 3.6 | walk mean hip 3.6 | stand switch wrist 2.1 | stand switch hip 0.0 | stand switch trunk 4.1 | stand switch two hips 0.7
+120.0 walk switch wrist 3.6 | walk switch hip 6.4 | walk switch trunk 3.6 | walk switch two hips 3.6 | walk mean wrist 2.9 | walk mean hip 2.9 | stand switch wrist 2.1 | stand switch hip 0.7 | stand switch trunk 4.8 | stand switch two hips 0.7
+150.0 walk switch wrist 3.6 | walk switch hip 5.7 | walk switch trunk 4.3 | walk switch two hips 3.6 | walk mean wrist 1.4 | walk mean hip 2.1 | stand switch wrist 1.4 | stand switch hip 0.7 | stand switch trunk 2.8 | stand switch two hips 0.7
+300.0 walk switch wrist 4.3 | walk switch hip 3.6 | walk switch trunk 5.0 | walk switch two hips 3.6 | walk mean wrist 0.0 | walk mean hip 0.0 | stand switch wrist 1.4 | stand switch hip 0.7 | stand switch trunk 2.8 | stand switch two hips 1.4
+600.0 walk switch wrist 3.6 | walk switch hip 3.6 | walk switch trunk 3.6 | walk switch two hips 2.1 | walk mean wrist 0.0 | walk mean hip 0.0 | stand switch wrist 2.1 | stand switch hip 1.4 | stand switch trunk 1.4 | stand switch two hips 1.4
+800.0 walk switch wrist 2.9 | walk switch hip 1.4 | walk switch trunk 3.6 | walk switch two hips 2.9 | walk mean wrist 0.0 | walk mean hip 0.0 | stand switch wrist 1.4 | stand switch hip 1.4 | stand switch trunk 2.1 | stand switch two hips 1.4
+900.0 walk switch wrist 2.9 | walk switch hip 1.4 | walk switch trunk 2.9 | walk switch two hips 2.9 | walk mean wrist 0.0 | walk mean hip 0.0 | stand switch wrist 1.4 | stand switch hip 1.4 | stand switch trunk 2.1 | stand switch two hips 1.4
+
+H. walking and standing together: detected modes from 2.5 to 20 Hz (%), and share of mode-free frequencies above a threshold (%), in the 48 cases that include both
+hip detected {'walk': [50.4, 5.1], 'stand': [58.6, 0.5], 'any': [85.3, 0.5], 'n': 139, 'cases': 48}
+hip false alarms {'walk': [4.3, 0.6], 'stand': [3.3, 1.8], 'any': [7.6, 1.7], 'n': 1496, 'cases': 47}
+wrist detected {'walk': [78.8, 2.9], 'stand': [59.9, 2.0], 'any': [89.8, 1.0], 'n': 139, 'cases': 48}
+wrist false alarms {'walk': [3.6, 1.2], 'stand': [3.6, 1.9], 'any': [6.9, 2.0], 'n': 1496, 'cases': 47}
+trunk detected {'walk': [77.4, 3.4], 'stand': [59.0, 1.4], 'any': [89.5, 1.6], 'n': 139, 'cases': 48}
+trunk false alarms {'walk': [3.6, 1.2], 'stand': [4.1, 1.9], 'any': [7.4, 2.8], 'n': 1496, 'cases': 47}
+two hips detected {'walk': [76.3, 7.8], 'stand': [59.4, 0.5], 'any': [89.8, 1.6], 'n': 139, 'cases': 48}
+two hips false alarms {'walk': [3.3, 1.2], 'stand': [3.5, 1.8], 'any': [6.7, 2.2], 'n': 1496, 'cases': 47}
+
+I. index by the other deck parameters (walking, alternating contact)
+deck_E 21020000000.0 modes 3 {'wrist': [94.1, 2.4], 'hip': [79.3, 3.9]}
+deck_E 23500000000.0 modes 3 {'wrist': [91.3, 5.1], 'hip': [67.8, 15.6]}
+deck_E 25740000000.0 modes 3 {'wrist': [91.8, 5.9], 'hip': [78.2, 8.2]}
+deck_E 27810000000.0 modes 3 {'wrist': [82.3, 18.5], 'hip': [59.5, 19.1]}
+deck_E 29730000000.0 modes 3 {'wrist': [93.2, 3.3], 'hip': [74.0, 5.0]}
+deck_E None modes 3 {'wrist': [93.0, 4.3], 'hip': [67.0, 14.3]}
+deck_E 33230000000.0 modes 3 {'wrist': [91.7, 4.9], 'hip': [80.6, 5.2]}
+deck_E 34680000000.0 modes 3 {'wrist': [74.2, 9.6], 'hip': [66.2, 9.6]}
+deck_rho 1800.0 modes 3 {'wrist': [81.9, 16.7], 'hip': [65.2, 14.3]}
+deck_rho 2300.0 modes 3 {'wrist': [84.1, 16.7], 'hip': [67.7, 15.1]}
+deck_rho 2400.0 modes 3 {'wrist': [93.0, 4.3], 'hip': [67.0, 14.3]}
+deck_rho 2500.0 modes 3 {'wrist': [90.1, 5.3], 'hip': [70.6, 4.7]}
+deck_rho 7850.0 modes 4 {'wrist': [90.3, 3.5], 'hip': [79.3, 7.1]}
+deck_W 2.0 modes 2 {'wrist': [82.1, 8.9], 'hip': [74.2, 5.1]}
+deck_W 2.5 modes 2 {'wrist': [87.2, 3.1], 'hip': [64.4, 17.0]}
+deck_W 3.0 modes 3 {'wrist': [93.0, 4.3], 'hip': [67.0, 14.3]}
+deck_W 3.5 modes 3 {'wrist': [94.2, 2.4], 'hip': [74.3, 9.4]}
+deck_W 4.0 modes 3 {'wrist': [88.6, 5.9], 'hip': [71.0, 11.1]}
+deck_t 0.12 modes 4 {'wrist': [88.8, 6.4], 'hip': [75.0, 4.6]}
+deck_t 0.15 modes 4 {'wrist': [88.9, 5.5], 'hip': [75.1, 6.2]}
+deck_t 0.2 modes 3 {'wrist': [93.0, 4.3], 'hip': [67.0, 14.3]}
+deck_t 0.24 modes 3 {'wrist': [82.1, 9.0], 'hip': [62.9, 12.8]}
+deck_t 0.3 modes 3 {'wrist': [93.8, 6.8], 'hip': [84.6, 9.5]}
+deck_L 8.0 modes 1 {'wrist': [99.8, 0.0], 'hip': [99.4, 0.1]}
+deck_L 10.5 modes 3 {'wrist': [96.1, 3.5], 'hip': [79.5, 21.2]}
+deck_L 14.0 modes 3 {'wrist': [93.0, 4.3], 'hip': [67.0, 14.3]}
+deck_L 18.0 modes 2 {'wrist': [88.0, 5.0], 'hip': [85.8, 4.3]}
+deck_L 24.0 modes 3 {'wrist': [83.2, 4.6], 'hip': [61.6, 13.6]}
+sec_I_set 0.0007192479034367999 modes 5 {'wrist': [61.0, 15.0], 'hip': [52.2, 7.7]}
+sec_I_set 0.0024274616740991993 modes 3 {'wrist': [93.0, 4.3], 'hip': [67.0, 14.3]}
+sec_I_set 0.0064732311309311985 modes 2 {'wrist': [98.4, 1.2], 'hip': [88.4, 2.1]}
+sec_I_set 0.011238248491199998 modes 2 {'wrist': [95.9, 4.6], 'hip': [92.4, 4.1]}
+sec_I_set 0.019419693392793595 modes 1 {'wrist': [99.4, 0.2], 'hip': [96.2, 1.3]}

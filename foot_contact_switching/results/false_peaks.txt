@@ -1,0 +1,35 @@
+            di                fa                 n_              
+contact   both  mean switch both mean switch   both   mean switch
+n  part                                                          
+-2 hip    27.8  26.6   24.1  0.4  1.3    4.6  675.0  675.0  675.0
+   hipM    NaN   NaN   27.8  NaN  NaN    4.9    NaN    NaN  675.0
+   torso   NaN   NaN   27.6  NaN  NaN    5.6    NaN    NaN  675.0
+   wrist  29.9  29.0   27.0  1.6  2.8    5.2  675.0  675.0  675.0
+-1 hip    10.1  10.8   40.1  1.4  0.9    7.5  560.0  560.0  560.0
+   hipM    NaN   NaN    8.5  NaN  NaN    0.2    NaN    NaN  560.0
+   torso   NaN   NaN    9.8  NaN  NaN    0.4    NaN    NaN  560.0
+   wrist   9.9  10.3    8.9  1.8  1.4    0.4  560.0  560.0  560.0
+ 1 hip    11.9  10.6   56.3  0.4  0.4   24.9  720.0  720.0  720.0
+   hipM    NaN   NaN   10.3  NaN  NaN    0.4    NaN    NaN  720.0
+   torso   NaN   NaN    9.3  NaN  NaN    0.0    NaN    NaN  720.0
+   wrist  11.1  10.4   10.1  0.6  0.6    0.1  720.0  720.0  720.0
+ 2 hip    32.1  29.2   36.2  3.5  3.6   10.1  890.0  890.0  890.0
+   hipM    NaN   NaN   44.8  NaN  NaN   17.2    NaN    NaN  890.0
+   torso   NaN   NaN   44.6  NaN  NaN   18.4    NaN    NaN  890.0
+   wrist  33.8  30.4   43.9  4.3  3.9   19.4  890.0  890.0  890.0
+ 3 hip    27.1  26.0   51.9  0.1  0.0   26.6  695.0  695.0  695.0
+   hipM    NaN   NaN   26.2  NaN  NaN    2.0    NaN    NaN  695.0
+   torso   NaN   NaN   26.4  NaN  NaN    2.0    NaN    NaN  695.0
+   wrist  26.7  25.8   25.5  0.3  0.3    2.6  695.0  695.0  695.0
+ 4 hip    25.0  25.3   40.0  0.3  0.3   11.4  625.0  625.0  625.0
+   hipM    NaN   NaN   44.0  NaN  NaN   27.0    NaN    NaN  625.0
+   torso   NaN   NaN   43.2  NaN  NaN   28.0    NaN    NaN  625.0
+   wrist  24.7  24.4   42.7  0.6  0.5   28.0  625.0  625.0  625.0
+ 5 hip    17.1  17.3   32.7  0.0  0.0   10.3  380.0  380.0  380.0
+   hipM    NaN   NaN   17.3  NaN  NaN    0.8    NaN    NaN  380.0
+   torso   NaN   NaN   17.6  NaN  NaN    1.3    NaN    NaN  380.0
+   wrist  17.6  17.8   16.9  0.5  0.8    1.1  380.0  380.0  380.0
+ 6 hip    22.9  22.3   33.7  0.3  0.3    7.1  595.0  595.0  595.0
+   hipM    NaN   NaN   31.5  NaN  NaN    7.4    NaN    NaN  595.0
+   torso   NaN   NaN   29.7  NaN  NaN    7.1    NaN    NaN  595.0
+   wrist  22.7  22.2   28.9  1.2  0.5    6.9  595.0  595.0  595.0

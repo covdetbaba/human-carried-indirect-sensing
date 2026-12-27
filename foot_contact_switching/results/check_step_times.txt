@@ -1,0 +1,3 @@
+hip rms step-time error per record (ms), left-right offset removed: median 0.87, 90% 1.38, max 2.36, n=100
+wrist rms step-time error per record (ms), left-right offset removed: median 0.82, 90% 1.42, max 2.59, n=100
+start error 19.04717585541214

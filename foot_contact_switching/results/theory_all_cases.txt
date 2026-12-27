@@ -1,0 +1,4 @@
+hip {'rms_median': np.float64(0.59), 'rms_max': np.float64(2.18), 'bias': np.float64(-0.12), 'rms_nocopies': np.float64(4.68), 'n': 225}
+{'sim': [69.94, 3.21], 'const': [87.56, 2.62], 'pred': [70.47, 3.59], 'mae': np.float64(8.8), 'mae_const': np.float64(18.8), 'r': np.float64(0.77), 'n': 650}
+wrist {'rms_median': np.float64(0.52), 'rms_max': np.float64(2.44), 'bias': np.float64(-0.16), 'rms_nocopies': np.float64(1.18), 'n': 225}
+{'sim': [85.36, 1.43], 'const': [88.91, 1.13], 'pred': [87.31, 0.97], 'mae': np.float64(4.0), 'mae_const': np.float64(5.0), 'r': np.float64(0.81), 'n': 650}

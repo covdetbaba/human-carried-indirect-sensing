@@ -1,0 +1,22 @@
+1340 new files
+set        contact       
+arm        switch             15
+body       both               40
+           mean               40
+           switch             40
+doseM      ['dose', 0.25]      5
+           ['dose', 0.5]       5
+           ['dose', 0.75]      5
+pelvis     mean               25
+           switch             25
+stand      switch            205
+standcal   switch            100
+stiffwalk  both                5
+           mean                5
+           switch              5
+walk       both              225
+           left               45
+           mean              225
+           switch            225
+walkcal    switch            100
+Name: name, dtype: int64

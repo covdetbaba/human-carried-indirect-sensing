@@ -1,4 +1,4 @@
-"""Single numbers: vibration level under the feet, bias of the spectra, copies of T1, standing resonance."""
+"""Single numbers: vibration level under the feet, bias of the spectra, sidebands of T1, standing resonance."""
 
 import json
 
@@ -31,11 +31,11 @@ for i, force in enumerate(levels):
     di = K[K.sel.astype(str) == json.dumps(sel)].di.mean()
     print(f'   force {str(force):>24s}  0.3-50 Hz {rms[0]:.3f} m/s2  2.5-50 Hz {rms[1]:.3f} m/s2  wrist index {di:.1f}')
 
-print('2. copies of T1 at the hip against walking speed, and ordinary transmissibility at T1')
+print('2. sidebands of T1 at the hip against walking speed, and ordinary transmissibility at T1')
 for v in range(5):
     c = H.apply_gait_stage(P.sel_cfg({} if v == 2 else {'walk_speed': v}))
     p = T.Tn(c, 'switch', 'hip', np.array([12.291]))[:, 0]
-    print(f"   {c['walk_speed']} m/s  stride {c['pacing_freq'] / 2:.3f} Hz  copies / unshifted power {p.sum() / p[T.NH] - 1:.2f}")
+    print(f"   {c['walk_speed']} m/s  stride {c['pacing_freq'] / 2:.3f} Hz  sidebands / unshifted power {p.sum() / p[T.NH] - 1:.2f}")
 for part in ('wrist', 'hip'):
     print(f"   transmissibility at the {part} {np.sqrt(T.Tn(cfg, 'switch', part, np.array([12.291]))[T.NH, 0]):.3f}")
 

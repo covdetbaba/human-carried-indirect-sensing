@@ -54,7 +54,7 @@ def run(sel, reps=range(5), verbose=True):
                 e0 = 10 * np.log10(S['mean'][m] / S['switch'][m])
                 ec = 10 * np.log10(carrier[m] / S['switch'][m])
                 print(
-                    f'{nm:14s} {seg:5s} {lo}-{hi} Hz  prediction-simulation: bias {e.mean():+.2f} dB rms {np.sqrt((e**2).mean()):.2f} dB | without copies: bias {ec.mean():+.2f} rms {np.sqrt((ec**2).mean()):.2f} | constant contact vs switching: rms {np.sqrt((e0**2).mean()):.2f}'
+                    f'{nm:14s} {seg:5s} {lo}-{hi} Hz  prediction-simulation: bias {e.mean():+.2f} dB rms {np.sqrt((e**2).mean()):.2f} dB | without sidebands: bias {ec.mean():+.2f} rms {np.sqrt((ec**2).mean()):.2f} | constant contact vs switching: rms {np.sqrt((e0**2).mean()):.2f}'
                 )
     return res, fs
 

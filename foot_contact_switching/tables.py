@@ -405,7 +405,7 @@ T['TABLEB1'] = dict(
         ],
         [
             'Theory',
-            '33 frequencies in the harmonic balance. Copies up to *n* = ±8 in the predicted spectra, and up to ±14 for the weak vibration levels.',
+            '33 frequencies in the harmonic balance. Sidebands up to *n* = ±8 in the predicted spectra, and up to ±14 for the weak vibration levels.',
         ],
     ],
     note='',

@@ -94,7 +94,7 @@ for i in range(10):
     r = {m: round(float(10 * np.log10(pw(D[i], b) / pw(D[8], b))), 1) for m, b in B.items()}
     R[f'level|{i}'] = dict(force=f, rms_all=round(rms[0], 4), rms_above_2p5=round(rms[1], 4), rel_800N=r)
     print(f, r, 'shaker force alone %.1f' % (20 * np.log10(f / 800)), 'rms 0.3-50 Hz %.3f, 2.5-50 Hz %.3f' % tuple(rms))
-print('\nE. predicted sources of the power in the half-power band of each mode (theory, copies up to order 14)')
+print('\nE. predicted sources of the power in the half-power band of each mode (theory, sidebands up to order 14)')
 for i in (0, 1, 2, 4, 8):
     for s in ('wrist', 'hip'):
         Sd = deck(i, s)

@@ -55,7 +55,7 @@ for f in sorted(glob.glob('out/walk__switch_r*.npz')):
         for (l, fr), (a, c) in zip(R_, b):
             if l[0] in 'BT' and l not in sh:
                 rows.append((m['name'], m['rep'], seg, l, fr) + tuple(sc.mode(q, B, fr, a, c, h)['oi'] for q in Q))
-s = pd.DataFrame(sp, columns=['name', 'rep', 'seg', 'bias', 'rms', 'rms_nocopies'])
+s = pd.DataFrame(sp, columns=['name', 'rep', 'seg', 'bias', 'rms', 'rms_nosidebands'])
 d = pd.DataFrame(rows, columns=['name', 'rep', 'seg', 'label', 'f', 'sim', 'const', 'pred'])
 d.to_pickle('work/theory_di.pkl')
 s.to_pickle('work/theory_db.pkl')
@@ -66,7 +66,7 @@ for seg in ('hip', 'wrist'):
         rms_median=round(x.rms.median(), 2),
         rms_max=round(x.rms.max(), 2),
         bias=round(x.bias.mean(), 2),
-        rms_nocopies=round(x.rms_nocopies.median(), 2),
+        rms_nosidebands=round(x.rms_nosidebands.median(), 2),
         n=len(x),
     )
     print(seg, R[f'db|{seg}'])

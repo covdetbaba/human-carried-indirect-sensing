@@ -234,7 +234,7 @@ def scoring():
                 (13.29, -25.6),
                 arrowprops=dict(arrowstyle='<->', lw=0.7, color=INK, shrinkA=0, shrinkB=0),
             )
-            ax.text(12.29, -25.1, 'copies at ±1 Hz', ha='center', va='bottom', fontsize=7.2)
+            ax.text(12.29, -25.1, 'sidebands at ±1 Hz', ha='center', va='bottom', fontsize=7.2)
     print({k: {a: round(float(b), 3) for a, b in v.items()} for k, v in res.items()})
     d = pd.read_pickle('work/scores.pkl')
     d = d[(d.tau == 0) & (d.curve == 'sv1')]
@@ -438,7 +438,7 @@ def theory():
             hatch='////' if s == 'trunk' else None,
             edgecolor='white' if s == 'trunk' else c,
         )
-        print(s, 'copies/carrier', p.sum() / 100 - 1, np.round(p[NH - 4 : NH + 5], 1))
+        print(s, 'sidebands/carrier', p.sum() / 100 - 1, np.round(p[NH - 4 : NH + 5], 1))
     ax.set_xticks(n)
     ax.set_xticklabels(['T1' if i == 0 else f'{i:+d}'.replace('-', '−') for i in n])
     ax.set_ylabel('Power relative to T1 (%)')
@@ -448,7 +448,7 @@ def theory():
     ax.legend(
         loc='upper left', ncol=3, handlelength=1, handletextpad=0.35, columnspacing=0.8, borderaxespad=0.1, fontsize=7
     )
-    lab(ax, 'b', 'Copies of mode T1')
+    lab(ax, 'b', 'Sidebands of mode T1')
     ax = f.add_axes([0.735, 0.625, 0.255, 0.30])
     fg = np.linspace(1, 50, 140)
     for s, c, nm in S3:
@@ -457,10 +457,10 @@ def theory():
     ax.set_xlim(0, 50)
     ax.set_ylim(0, 1.75)
     ax.set_xlabel('Frequency of deck motion (Hz)')
-    ax.set_ylabel('Copies / unshifted power')
+    ax.set_ylabel('Sidebands / unshifted power')
     ax.text(30, 1.2, 'hip', fontsize=7.6)
     ax.text(24, 0.11, 'trunk and wrist', fontsize=7.6)
-    lab(ax, 'c', 'Power of all copies')
+    lab(ax, 'c', 'Power of all sidebands')
     ax = f.add_axes([0.075, 0.085, 0.915, 0.37])
     h = r['hip']
     m = (G >= 2.5) & (G <= 45)
@@ -477,7 +477,7 @@ def theory():
             Line2D([], [], color=INK, lw=1, ls=(0, (3, 1.3))),
             Line2D([], [], color=GY, lw=1.1),
         ],
-        ['Simulation', 'Theory, no fitted parameter', 'Theory without the copies'],
+        ['Simulation', 'Theory, no fitted parameter', 'Theory without the sidebands'],
         loc='upper right',
         handlelength=2.6,
     )
@@ -1145,7 +1145,7 @@ def weak():
             Line2D([], [], color=TE, lw=1.4),
             Line2D([], [], marker='v', ls='', ms=4, color=INK, mew=0),
         ],
-        ['Walking, wrist', 'Walking, hip', 'Walking, average contact', 'Standing', 'Copies of B1'],
+        ['Walking, wrist', 'Walking, hip', 'Walking, average contact', 'Standing', 'Sidebands of B1'],
         loc='lower center',
         ncol=5,
         bbox_to_anchor=(0.53, -0.012),

@@ -1,0 +1,2 @@
+standing, 32 decks, 202 modes: largest shift 0.0488 Hz, 0.82%, 1.46 times the frequency resolution; baseline deck 0.0149 Hz
+walking, 32 decks, 202 modes: largest shift 0.0135 Hz, 0.74%, 0.11 times the frequency resolution; baseline deck 0.0089 Hz

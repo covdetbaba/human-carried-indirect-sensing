@@ -59,7 +59,7 @@ D. deck motion by shaker force (from the records with average contact): power re
 800.0 {'B1': 0.0, 'B2': 0.0, 'T1': 0.0, 'B3': 0.0} shaker force alone 0.0 rms 0.3-50 Hz 0.414, 2.5-50 Hz 0.402
 900.0 {'B1': 0.9, 'B2': 1.0, 'T1': 1.0, 'B3': 1.0} shaker force alone 1.0 rms 0.3-50 Hz 0.465, 2.5-50 Hz 0.452
 
-E. predicted sources of the power in the half-power band of each mode (theory, copies up to order 14)
+E. predicted sources of the power in the half-power band of each mode (theory, sidebands up to order 14)
 10.0 wrist {'B2': {'unshifted': 87, 'first_mode': 2, 'others': 0, 'noise': 11, 'diff_db': -0.5}, 'T1': {'unshifted': 23, 'first_mode': 67, 'others': 1, 'noise': 9, 'diff_db': 1.2}, 'B3': {'unshifted': 38, 'first_mode': 18, 'others': 2, 'noise': 43, 'diff_db': 0.1}}
 10.0 hip {'B2': {'unshifted': 13, 'first_mode': 70, 'others': 13, 'noise': 4, 'diff_db': -1.2}, 'T1': {'unshifted': 19, 'first_mode': 59, 'others': 6, 'noise': 15, 'diff_db': 0.8}, 'B3': {'unshifted': 30, 'first_mode': 14, 'others': 16, 'noise': 40, 'diff_db': -0.6}}
 30.0 wrist {'B2': {'unshifted': 93, 'first_mode': 1, 'others': 0, 'noise': 6, 'diff_db': -0.4}, 'T1': {'unshifted': 41, 'first_mode': 52, 'others': 1, 'noise': 7, 'diff_db': 0.9}, 'B3': {'unshifted': 60, 'first_mode': 11, 'others': 2, 'noise': 27, 'diff_db': 0.0}}

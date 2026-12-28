@@ -3,7 +3,7 @@
   "rms_median": 0.59,
   "rms_max": 2.18,
   "bias": -0.12,
-  "rms_nocopies": 4.68,
+  "rms_nosidebands": 4.68,
   "n": 225
  },
  "di|hip": {
@@ -28,7 +28,7 @@
   "rms_median": 0.52,
   "rms_max": 2.44,
   "bias": -0.16,
-  "rms_nocopies": 1.18,
+  "rms_nosidebands": 1.18,
   "n": 225
  },
  "di|wrist": {

@@ -9,12 +9,12 @@
    force    (600.0, 600.0, 600.0)  0.3-50 Hz 0.312 m/s2  2.5-50 Hz 0.302 m/s2  wrist index 93.0
    force    (800.0, 800.0, 800.0)  0.3-50 Hz 0.414 m/s2  2.5-50 Hz 0.402 m/s2  wrist index 93.0
    force    (900.0, 900.0, 900.0)  0.3-50 Hz 0.465 m/s2  2.5-50 Hz 0.452 m/s2  wrist index 93.0
-2. copies of T1 at the hip against walking speed, and ordinary transmissibility at T1
-   0.5 m/s  stride 0.775 Hz  copies / unshifted power 1.04
-   1.0 m/s  stride 0.887 Hz  copies / unshifted power 1.28
-   1.5 m/s  stride 1.000 Hz  copies / unshifted power 1.55
-   2.0 m/s  stride 1.113 Hz  copies / unshifted power 1.78
-   2.5 m/s  stride 1.225 Hz  copies / unshifted power 1.86
+2. sidebands of T1 at the hip against walking speed, and ordinary transmissibility at T1
+   0.5 m/s  stride 0.775 Hz  sidebands / unshifted power 1.04
+   1.0 m/s  stride 0.887 Hz  sidebands / unshifted power 1.28
+   1.5 m/s  stride 1.000 Hz  sidebands / unshifted power 1.55
+   2.0 m/s  stride 1.113 Hz  sidebands / unshifted power 1.78
+   2.5 m/s  stride 1.225 Hz  sidebands / unshifted power 1.86
    transmissibility at the wrist 0.291
    transmissibility at the hip 0.206
 3. reduction of a computed peak by the Hann window (bias error)

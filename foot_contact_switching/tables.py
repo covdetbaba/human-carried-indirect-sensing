@@ -220,35 +220,18 @@ T['TABLE6'] = dict(
     merge=mg,
     note='Values are means of five realizations with 95% confidence intervals. The one-foot condition was run in one realization. The number of modes is the total over the 52 cases in each realization.',
 )
-d = pd.read_pickle('work/scores.pkl')
-d['contact'] = d.contact.astype(str)
-TH = pickle.load(open('work/thresholds.pkl', 'rb'))
-N = d[(d.set == 'walk') & (d.tau == 0) & (d.label == 'none') & (d.curve == 'sv1')]
-s2 = pd.read_pickle('work/false_peaks.pkl')
-s2 = s2[s2.free]
-s1 = s2[(s2.n.abs() == 1) & (s2.f >= 2.5) & (s2.f <= 20)]
-s2 = s2[s2.label == 'B1']
-
-
-def rate(x, c, p):
-    v = x[(x.contact == c) & (x.part == p)]
-    return f"{100*(v.di>=TH['walk',p,'sv1']).mean():.1f}"
-
-
+SINGLE = json.load(open('results/single_sensors.json'))
 R = []
-for nm, x in (
-    ('One stride frequency below or above a mode between 2.5 and 20 Hz', s1),
-    ('Two stride frequencies above B1', s2[s2.n == 2]),
-    ('Three stride frequencies above B1', s2[s2.n == 3]),
-    ('Four stride frequencies above B1', s2[s2.n == 4]),
-    ('All mode-free frequencies', N),
+for nm, k in (
+    ('One stride frequency below or above a mode between 2.5 and 20 Hz', 'one'),
+    ('Two stride frequencies above B1', 'two'),
+    ('Three stride frequencies above B1', 'three'),
+    ('Four stride frequencies above B1', 'four'),
+    ('All mode-free frequencies', 'all'),
 ):
-    n = len(x[(x.contact == 'switch') & (x.part == 'hip')]) // 5
-    R.append(
-        [nm, f'{n}']
-        + [rate(x, 'switch', p) for p in ('hip', 'wrist', 'torso', 'hipM')]
-        + [rate(x, 'mean', p) for p in ('hip', 'wrist')]
-    )
+    r = SINGLE[f'false_peaks|{k}']
+    cols = ('switch|hip', 'switch|wrist', 'switch|torso', 'switch|hipM', 'mean|hip', 'mean|wrist')
+    R.append([nm, str(r['points'])] + [f'{r[c]:.1f}' for c in cols])
 T['TABLE7'] = dict(
     title='Share of scores above the detection threshold (%) at frequencies where the deck has no mode.',
     widths=[2.3, 0.72, 0.62, 0.62, 0.62, 0.62, 0.5, 0.5],
@@ -259,7 +242,7 @@ T['TABLE7'] = dict(
     ],
     rows=R,
     hmerge=[(0, 2, 5), (0, 6, 7)],
-    note='The number of points is the total over the 52 walking cases in each realization. Values are means of five realizations. The same thresholds were used for both contact conditions.',
+    note='The number of points is the total over the 52 walking cases in each realization. Values are means of five realizations and, for one hip and the wrist, of the left and right sensors. The same thresholds were used for both contact conditions.',
 )
 T['TABLE8'] = dict(
     title='Guidance suggested by the simulations.',
@@ -272,7 +255,7 @@ T['TABLE8'] = dict(
         [
             'Position of the sensor',
             'When walking, wear the sensor on the wrist or the trunk, or combine two synchronized hip sensors. Avoid a single smartphone in a trouser pocket for modes between about 2.5 and 20 Hz.',
-            'Detection of 78–80% compared with 52%',
+            'Detection of 77–80% compared with 49%',
         ],
         [
             'Modes above 25 Hz',
@@ -282,7 +265,7 @@ T['TABLE8'] = dict(
         [
             'Walk or stand',
             'Do both. Walk to cover modes with a node at mid-span, and stand to detect the other modes more reliably.',
-            'Detection of 85–90% together compared with 50–79% for one activity',
+            'Detection of 84–90% together compared with 49–78% for one activity',
         ],
         [
             'Weak vibration',
@@ -302,7 +285,7 @@ T['TABLE8'] = dict(
         [
             'Doubtful peaks',
             'Suspect any peak that lies a whole number of stride frequencies from a stronger peak. Repeat the crossing at another pace.',
-            'Up to 68% of scores above the threshold',
+            'Up to 66% of scores above the threshold',
         ],
         [
             'Step times',
@@ -310,7 +293,7 @@ T['TABLE8'] = dict(
             'Index of 12 with the errors and 80 after the estimation at the wrist',
         ],
     ],
-    note='The percentages are shares of the bending and torsional modes between 2.5 and 20 Hz that were detected at a false-alarm rate of 5%. The false-alarm rate of walking and standing together was 7–8%.',
+    note='The percentages are shares of the bending and torsional modes between 2.5 and 20 Hz that were detected at a false-alarm rate of 5%. The false-alarm rate of walking and standing together was about 7%.',
 )
 R8 = json.load(open('results/conditions.json'))
 q = lambda l, k: '{:.1f} ± {:.1f}'.format(*R8[f'mode|{l}|{k}'])

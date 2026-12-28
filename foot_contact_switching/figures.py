@@ -106,7 +106,8 @@ HH = max(1 / TR, sc.DG)
 R1, R2, R3, R5, R6 = [
     json.load(open(f'results/{n}.json')) for n in ('gap', 'sensitivity', 'detection', 'bandwidth', 'hip_loss')
 ]
-THR = pickle.load(open('work/thresholds.pkl', 'rb'))
+THR = pickle.load(open('work/thresholds_single.pkl', 'rb'))
+SINGLE = json.load(open('results/single_sensors.json'))
 
 
 def body_contact():
@@ -236,12 +237,11 @@ def scoring():
             )
             ax.text(12.29, -25.1, 'sidebands at ±1 Hz', ha='center', va='bottom', fontsize=7.2)
     print({k: {a: round(float(b), 3) for a, b in v.items()} for k, v in res.items()})
-    d = pd.read_pickle('work/scores.pkl')
-    d = d[(d.tau == 0) & (d.curve == 'sv1')]
+    d = pd.read_pickle('work/scores_single.pkl')
+    d = d[(d.curve == 'sv1') & (d.length == 'full') & d.part.isin(['hipL', 'hipR', 'wristL', 'wristR'])].copy()
+    d['part'] = d.part.str[:-1]
     N = d[(d.set == 'walkcal') & (d.label == 'none')]
-    K = pd.read_pickle('work/known.pkl')
-    K['contact'] = K.contact.astype(str)
-    K = band(K[(K.set == 'walk') & (K.contact == 'switch') & (K.tau == 0)])
+    K = band(d[(d.set == 'walk') & (d.contact == 'switch')])
     ax = f.add_axes([0.665, 0.17, 0.32, 0.67])
     x = np.linspace(0, 100, 401)
     ex = lambda v: [100 * (v >= t).mean() for t in x]
@@ -691,7 +691,7 @@ def detection():
         for a, s in enumerate(('walk', 'stand')):
             for k, (p, n) in enumerate(P):
                 x = k + a * 4.35
-                v = R3[f'det|{l}|{s}'][p]
+                v = SINGLE[f'mode|{s}|{l}'][p]
                 no = l == 'L1' and p == 'wrist'
                 c = 'white' if no else cm(v[0] / 100)
                 ax.add_patch(plt.Rectangle((x + 0.03, i + 0.04), 0.94, 0.92, color=c, lw=0))

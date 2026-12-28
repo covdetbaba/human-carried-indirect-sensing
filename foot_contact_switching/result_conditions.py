@@ -1,4 +1,4 @@
-"""Damping, vibration level, and sensor noise on the baseline deck, index of each baseline mode, walking and standing together, and the other deck parameters (Table 5, Figs. 13 and 14, Sections 3.5 and 3.6)."""
+"""Damping, vibration level, and sensor noise on the baseline deck, index of each baseline mode, walking and standing together, and the other deck parameters."""
 
 from common import *
 import pickle, scoring as sc, theory_spectra as T, solver as F, spectra as P

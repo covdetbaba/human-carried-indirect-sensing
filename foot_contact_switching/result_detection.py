@@ -1,4 +1,4 @@
-"""False-alarm thresholds from the calibration decks and detected modes by position and activity (Sections 2.11 and 3.6, Fig. 15)."""
+"""False-alarm thresholds from the calibration decks and detected modes by position and activity."""
 
 from common import *
 import pickle

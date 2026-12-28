@@ -1,4 +1,4 @@
-"""Write the tables of the paper to results/tables.json."""
+"""Write the tables to results/tables.json."""
 
 from common import *
 import pickle
@@ -48,7 +48,7 @@ T['TABLE1'] = dict(
             '10, 30, 60, 90, 120, 150, 300, 600, 900',
             'Weak to strong vibration',
         ],
-        ['Walking speed *v* (m/s)', '1.5', '0.5, 1.0, 2.0, 2.5', 'Slow to fast walking (Table A.1)'],
+        ['Walking speed *v* (m/s)', '1.5', '0.5, 1.0, 2.0, 2.5', 'Slow to fast walking'],
         [
             'Sensor noise density (µ*g*/√Hz)',
             '75',
@@ -272,42 +272,42 @@ T['TABLE8'] = dict(
         [
             'Position of the sensor',
             'When walking, wear the sensor on the wrist or the trunk, or combine two synchronized hip sensors. Avoid a single smartphone in a trouser pocket for modes between about 2.5 and 20 Hz.',
-            'Detection of 78–80% compared with 52% (Fig. 15)',
+            'Detection of 78–80% compared with 52%',
         ],
         [
             'Modes above 25 Hz',
             'Prefer the hip or the trunk to the wrist, or use a sensor with lower noise.',
-            'Wrist signal near the noise floor (Table 6)',
+            'Wrist signal near the noise floor',
         ],
         [
             'Walk or stand',
             'Do both. Walk to cover modes with a node at mid-span, and stand to detect the other modes more reliably.',
-            'Detection of 85–90% together compared with 50–79% for one activity (Section 3.6)',
+            'Detection of 85–90% together compared with 50–79% for one activity',
         ],
         [
             'Weak vibration',
             'Rely on standing when the structure vibrates weakly, especially when its first mode lies close to the pacing frequency.',
-            'T1 and B3 found in all realizations during standing and rarely during walking at the two lowest levels (Section 3.5.2)',
+            'T1 and B3 found in all realizations during standing and rarely during walking at the two lowest levels',
         ],
         [
             'Walking speed',
             'If only a hip sensor is available, walk slowly.',
-            'Loss of 5.6 points at 0.5 m/s and 22.8 points at 1.5 m/s (Fig. 11(b))',
+            'Loss of 5.6 points at 0.5 m/s and 22.8 points at 1.5 m/s',
         ],
         [
             'Modes at risk',
             'Estimate the ratio 2*ζf*/*f*~s~. Modes with a ratio between 0.2 and 2.5 are blurred most at the hip.',
-            'Loss of 17.5 points (Fig. 11(a))',
+            'Loss of 17.5 points',
         ],
         [
             'Doubtful peaks',
             'Suspect any peak that lies a whole number of stride frequencies from a stronger peak. Repeat the crossing at another pace.',
-            'Up to 68% of scores above the threshold (Table 7)',
+            'Up to 68% of scores above the threshold',
         ],
         [
             'Step times',
             'Estimate the step times from the record itself. Errors of 20 ms make the removal of the gait lines fail.',
-            'Index of 12 with the errors and 80 after the estimation at the wrist (Fig. 12(d))',
+            'Index of 12 with the errors and 80 after the estimation at the wrist',
         ],
     ],
     note='The percentages are shares of the bending and torsional modes between 2.5 and 20 Hz that were detected at a false-alarm rate of 5%. The false-alarm rate of walking and standing together was 7–8%.',
@@ -405,7 +405,7 @@ T['TABLEB1'] = dict(
         ],
         [
             'Theory',
-            '33 frequencies in Eq. (6). Copies up to *n* = ±8 in Eq. (7), and up to ±14 for the vibration levels in Section 3.5.2.',
+            '33 frequencies in the harmonic balance. Copies up to *n* = ±8 in the predicted spectra, and up to ±14 for the weak vibration levels.',
         ],
     ],
     note='',

@@ -1,4 +1,4 @@
-"""Sensitivity to switching depth, body parameters, arm frequency, leg stiffness, hip coupling, and walking speed (Section 3.4)."""
+"""Sensitivity to switching depth, body parameters, arm frequency, leg stiffness, hip coupling, and walking speed."""
 
 from common import *
 import score_all as tab

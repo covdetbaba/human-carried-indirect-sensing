@@ -1,4 +1,4 @@
-"""Draw Figs. 2 and 4 to 15 of the paper into figures/. Usage: python figures.py [spectra gap ...], with the names listed in ALL at the end of the file."""
+"""Draw the figures into figures/. Usage: python figures.py [spectra gap ...], with the names listed in ALL at the end of the file."""
 
 import os, sys, json, pickle, numpy as np
 
@@ -774,7 +774,7 @@ def workflow():
     box(X_[3], 2.10, w, h, 'Index of each mode', 'from 0 to 100')
     box(X_[3], 1.28, w, h, 'Detection threshold', '5% false alarms on\n100 calibration decks')
     box(X_[3], 0.46, w, h, 'Detected modes', 'by sensor position\nand activity')
-    box(X_[1], 0.46, w, h, 'Theory', 'periodic contact factor,\nEqs. (5)–(7)', fc='#FBE3D8', ec=OR)
+    box(X_[1], 0.46, w, h, 'Theory', 'periodic contact factor,\nharmonic balance', fc='#FBE3D8', ec=OR)
     box(X_[2], 0.46, w, h, 'Predicted spectra', 'no fitted parameter', fc='#FBE3D8', ec=OR)
     g = X_[1] - X_[0] - w
     mid = lambda i: X_[i] + w + g / 2

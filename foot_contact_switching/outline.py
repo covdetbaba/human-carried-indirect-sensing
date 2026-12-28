@@ -1,4 +1,4 @@
-"""Draw the body model of Fig. 5(a) and 5(b) from its stored vector outline."""
+"""Draw the body model from its stored vector outline."""
 
 import gzip
 import json

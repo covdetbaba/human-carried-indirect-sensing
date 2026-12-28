@@ -1,4 +1,4 @@
-"""Index lost to switching against modal bandwidth over stride frequency, and effect of the smoothing width (Fig. 11(a), Sections 3.3 and 3.4.5)."""
+"""Index lost to switching against modal bandwidth over stride frequency, and effect of the smoothing width."""
 
 from common import *
 import scoring as sc, glob

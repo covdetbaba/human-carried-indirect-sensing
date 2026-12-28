@@ -1,4 +1,4 @@
-"""Accuracy of the step times estimated from each record, for five cases and a start error of 20 ms (Appendix C)."""
+"""Accuracy of the step times estimated from each record, for five cases and a start error of 20 ms."""
 
 import numpy as np, solver as F, spectra as P, step_times as RF, json
 

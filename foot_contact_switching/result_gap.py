@@ -1,4 +1,4 @@
-"""Mean index by frequency band and contact condition, by mode, and by case (Table 6, Fig. 9, Section 3.1)."""
+"""Mean index by frequency band and contact condition, by mode, and by case."""
 
 import pandas as pd, numpy as np, json
 from scipy import stats

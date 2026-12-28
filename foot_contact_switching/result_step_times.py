@@ -1,4 +1,4 @@
-"""Index with exact, wrong, and estimated step times (Fig. 12(d), Section 3.4.4)."""
+"""Index with exact, wrong, and estimated step times."""
 
 from common import *
 import scoring as sc, glob

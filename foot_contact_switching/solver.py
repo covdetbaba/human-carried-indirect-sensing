@@ -82,7 +82,7 @@ def _human(cfg):
 
 H.build_human = _human
 CONTACT = (
-    None  # None: as in the paper. 'both': both feet always coupled. 'left': left foot always coupled, right never.
+    None  # None: alternating contact. 'both': both feet always coupled. 'left': left foot always coupled, right never.
 )
 
 

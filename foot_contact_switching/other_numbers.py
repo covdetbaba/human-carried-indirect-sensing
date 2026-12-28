@@ -1,4 +1,4 @@
-"""Single numbers quoted in the text: vibration level under the feet, bias of the spectra, copies of T1, standing resonance."""
+"""Single numbers: vibration level under the feet, bias of the spectra, copies of T1, standing resonance."""
 
 import json
 

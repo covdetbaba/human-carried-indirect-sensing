@@ -16,7 +16,7 @@ simulate)
 esac
 for s in score_all group_bandwidth result_gap result_sensitivity result_detection result_conditions result_bandwidth \
     result_hip_loss false_peaks result_step_times check_step_times theory_spectra theory_all_cases published_checks \
-    plate_check other_numbers tables figures; do
+    plate_check check_person_frequencies other_numbers tables figures; do
     echo "== $s"
     python3 $s.py > results/$s.txt
 done

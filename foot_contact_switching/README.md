@@ -34,6 +34,7 @@ Requirements: the packages in `requirements.txt`, pandas, Pillow, the Liberation
 | `result_detection.py` | False-alarm thresholds and detected modes |
 | `false_peaks.py` | Scores at multiples of the stride frequency from each mode |
 | `published_checks.py`, `plate_check.py` | Comparison with published measurements and with a plate model |
+| `check_person_frequencies.py` | Shift of the deck frequencies caused by the person |
 | `other_numbers.py` | Vibration level under the feet, bias error, copies against walking speed, and standing resonance |
 | `tables.py`, `figures.py`, `outline.py` | All tables and figures |
 | `data/` | Packed spectra of all 1340 simulated sets of 20 records and of the 90 sets with estimated step times, and the outline of the body model |

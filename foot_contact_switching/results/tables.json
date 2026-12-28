@@ -663,28 +663,28 @@
    [
     "One stride frequency below or above a mode between 2.5 and 20 Hz",
     "206",
-    "18.3",
-    "0.3",
+    "15.2",
+    "0.4",
     "0.2",
     "0.4",
     "0.5",
-    "0.8"
+    "0.7"
    ],
    [
     "Two stride frequencies above B1",
     "50",
-    "32.4",
-    "55.2",
+    "30.0",
+    "54.6",
     "53.2",
     "49.2",
-    "11.6",
+    "11.0",
     "12.0"
    ],
    [
     "Three stride frequencies above B1",
     "46",
-    "67.8",
-    "6.5",
+    "66.3",
+    "5.4",
     "4.8",
     "5.7",
     "0.0",
@@ -693,8 +693,8 @@
    [
     "Four stride frequencies above B1",
     "49",
-    "22.9",
-    "65.7",
+    "21.0",
+    "65.9",
     "65.3",
     "64.1",
     "0.0",
@@ -703,11 +703,11 @@
    [
     "All mode-free frequencies",
     "1607",
-    "4.5",
+    "4.1",
     "3.4",
     "3.5",
     "3.3",
-    "0.7",
+    "0.5",
     "1.0"
    ]
   ],
@@ -723,7 +723,7 @@
     7
    ]
   ],
-  "note": "The number of points is the total over the 52 walking cases in each realization. Values are means of five realizations. The same thresholds were used for both contact conditions."
+  "note": "The number of points is the total over the 52 walking cases in each realization. Values are means of five realizations and, for one hip and the wrist, of the left and right sensors. The same thresholds were used for both contact conditions."
  },
  "TABLE8": {
   "title": "Guidance suggested by the simulations.",
@@ -746,7 +746,7 @@
    [
     "Position of the sensor",
     "When walking, wear the sensor on the wrist or the trunk, or combine two synchronized hip sensors. Avoid a single smartphone in a trouser pocket for modes between about 2.5 and 20 Hz.",
-    "Detection of 78–80% compared with 52%"
+    "Detection of 77–80% compared with 49%"
    ],
    [
     "Modes above 25 Hz",
@@ -756,7 +756,7 @@
    [
     "Walk or stand",
     "Do both. Walk to cover modes with a node at mid-span, and stand to detect the other modes more reliably.",
-    "Detection of 85–90% together compared with 50–79% for one activity"
+    "Detection of 84–90% together compared with 49–78% for one activity"
    ],
    [
     "Weak vibration",
@@ -776,7 +776,7 @@
    [
     "Doubtful peaks",
     "Suspect any peak that lies a whole number of stride frequencies from a stronger peak. Repeat the crossing at another pace.",
-    "Up to 68% of scores above the threshold"
+    "Up to 66% of scores above the threshold"
    ],
    [
     "Step times",
@@ -784,7 +784,7 @@
     "Index of 12 with the errors and 80 after the estimation at the wrist"
    ]
   ],
-  "note": "The percentages are shares of the bending and torsional modes between 2.5 and 20 Hz that were detected at a false-alarm rate of 5%. The false-alarm rate of walking and standing together was 7–8%."
+  "note": "The percentages are shares of the bending and torsional modes between 2.5 and 20 Hz that were detected at a false-alarm rate of 5%. The false-alarm rate of walking and standing together was about 7%."
  },
  "TABLE5": {
   "title": "Index of the modes of the baseline deck.",

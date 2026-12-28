@@ -1,0 +1,108 @@
+A. thresholds (95th percentile of the index at mode-free frequencies of the calibration decks)
+walk one hip {'t': 77.9, 'values': 7026}
+walk wrist {'t': 73.0, 'values': 7026}
+walk trunk {'t': 73.4, 'values': 3513}
+walk two hips {'t': 73.9, 'values': 3513}
+stand one hip {'t': 49.5, 'values': 7240}
+stand wrist {'t': 48.8, 'values': 7240}
+stand trunk {'t': 49.1, 'values': 3620}
+stand two hips {'t': 49.2, 'values': 3620}
+short one hip {'t': 72.0, 'values': 7026}
+short wrist {'t': 71.6, 'values': 7026}
+short trunk {'t': 71.4, 'values': 3513}
+short two hips {'t': 72.1, 'values': 3513}
+
+B. detected bending and torsional modes (%), mean and 95% confidence interval of five realizations
+walk 2.5-20 Hz {'hip': [49.4, 2.8], 'wrist': [79.5, 3.0], 'torso': [78.7, 3.2], 'hipM': [77.5, 6.4]}
+walk 20-50 Hz {'hip': [16.2, 4.3], 'wrist': [16.1, 3.6], 'torso': [23.6, 8.8], 'hipM': [26.9, 11.1]}
+stand 2.5-20 Hz {'hip': [58.6, 1.0], 'wrist': [59.4, 1.7], 'torso': [59.0, 1.4], 'hipM': [59.4, 0.5]}
+stand 20-50 Hz {'hip': [19.6, 3.2], 'wrist': [11.7, 1.2], 'torso': [17.8, 2.8], 'hipM': [19.3, 3.5]}
+short 2.5-20 Hz {'hip': [53.3, 7.2], 'wrist': [54.3, 5.0], 'torso': [55.3, 1.5], 'hipM': [52.2, 9.4]}
+short 20-50 Hz {'hip': [19.4, 10.2], 'wrist': [9.3, 4.0], 'torso': [18.8, 8.5], 'hipM': [21.0, 12.3]}
+
+C. detected share of each mode (%)
+walk B1 {'hip': [96.0, 0.0], 'wrist': [96.0, 0.0], 'torso': [96.0, 0.0], 'hipM': [97.0, 1.0]}
+walk B2 {'hip': [76.0, 5.0], 'wrist': [85.0, 1.0], 'torso': [85.0, 3.0], 'hipM': [84.0, 2.0]}
+walk T1 {'hip': [37.0, 8.0], 'wrist': [78.0, 4.0], 'torso': [78.0, 6.0], 'hipM': [74.0, 15.0]}
+walk B3 {'hip': [25.0, 11.0], 'wrist': [70.0, 11.0], 'torso': [68.0, 10.0], 'hipM': [70.0, 17.0]}
+walk L1 {'hip': [46.0, 12.0], 'wrist': [8.0, 5.0], 'torso': [42.0, 8.0], 'hipM': [54.0, 20.0]}
+walk T2 {'hip': [29.0, 8.0], 'wrist': [34.0, 9.0], 'torso': [42.0, 19.0], 'hipM': [45.0, 21.0]}
+walk T3 {'hip': [5.0, 3.0], 'wrist': [4.0, 1.0], 'torso': [8.0, 5.0], 'hipM': [11.0, 6.0]}
+stand B1 {'hip': [98.0, 1.0], 'wrist': [98.0, 1.0], 'torso': [98.0, 0.0], 'hipM': [98.0, 0.0]}
+stand B2 {'hip': [4.0, 2.0], 'wrist': [6.0, 2.0], 'torso': [4.0, 2.0], 'hipM': [4.0, 1.0]}
+stand T1 {'hip': [91.0, 6.0], 'wrist': [92.0, 6.0], 'torso': [92.0, 4.0], 'hipM': [94.0, 5.0]}
+stand B3 {'hip': [88.0, 4.0], 'wrist': [87.0, 4.0], 'torso': [88.0, 5.0], 'hipM': [88.0, 3.0]}
+stand L1 {'hip': [79.0, 5.0], 'wrist': [14.0, 5.0], 'torso': [46.0, 7.0], 'hipM': [80.0, 3.0]}
+stand T2 {'hip': [7.0, 3.0], 'wrist': [3.0, 2.0], 'torso': [8.0, 5.0], 'hipM': [7.0, 5.0]}
+stand T3 {'hip': [25.0, 5.0], 'wrist': [13.0, 3.0], 'torso': [20.0, 3.0], 'hipM': [24.0, 4.0]}
+short B1 {'hip': [96.0, 0.0], 'wrist': [96.0, 0.0], 'torso': [96.0, 0.0], 'hipM': [96.0, 0.0]}
+short B2 {'hip': [4.0, 2.0], 'wrist': [4.0, 2.0], 'torso': [4.0, 1.0], 'hipM': [3.0, 1.0]}
+short T1 {'hip': [80.0, 16.0], 'wrist': [80.0, 16.0], 'torso': [85.0, 3.0], 'hipM': [80.0, 16.0]}
+short B3 {'hip': [83.0, 12.0], 'wrist': [85.0, 3.0], 'torso': [83.0, 5.0], 'hipM': [79.0, 18.0]}
+short L1 {'hip': [60.0, 17.0], 'wrist': [7.0, 4.0], 'torso': [43.0, 13.0], 'hipM': [57.0, 17.0]}
+short T2 {'hip': [6.0, 8.0], 'wrist': [4.0, 3.0], 'torso': [10.0, 15.0], 'hipM': [9.0, 14.0]}
+short T3 {'hip': [27.0, 19.0], 'wrist': [9.0, 7.0], 'torso': [22.0, 13.0], 'hipM': [28.0, 20.0]}
+
+D. false-alarm rate at mode-free frequencies of the test cases (%)
+walk 0-50 Hz {'hip': [4.1, 0.6], 'wrist': [3.4, 1.1], 'torso': [3.5, 1.1], 'hipM': [3.3, 1.1]}
+walk 2.5-20 Hz {'hip': [5.1, 0.7], 'wrist': [4.2, 1.4], 'torso': [4.1, 1.4], 'hipM': [3.7, 1.1]}
+walk 20-50 Hz {'hip': [1.3, 0.5], 'wrist': [1.2, 0.7], 'torso': [2.2, 0.6], 'hipM': [2.5, 1.6]}
+stand 0-50 Hz {'hip': [3.2, 1.4], 'wrist': [3.6, 1.7], 'torso': [4.0, 2.0], 'hipM': [3.5, 1.8]}
+stand 2.5-20 Hz {'hip': [2.1, 1.5], 'wrist': [2.5, 2.1], 'torso': [2.7, 2.1], 'hipM': [2.3, 1.9]}
+stand 20-50 Hz {'hip': [9.3, 2.5], 'wrist': [9.6, 1.6], 'torso': [11.1, 3.1], 'hipM': [10.3, 3.3]}
+short 0-50 Hz {'hip': [3.4, 0.8], 'wrist': [3.8, 1.3], 'torso': [4.1, 1.1], 'hipM': [3.6, 0.8]}
+short 2.5-20 Hz {'hip': [2.6, 1.2], 'wrist': [3.2, 1.1], 'torso': [3.1, 0.9], 'hipM': [2.8, 1.4]}
+short 20-50 Hz {'hip': [8.3, 4.3], 'wrist': [7.4, 3.4], 'torso': [9.4, 4.0], 'hipM': [8.2, 4.0]}
+
+E. index between 2.5 and 20 Hz
+switch {'wrist': [81.5, 1.3], 'hip': [67.0, 2.4], 'gap': [14.5, 2.3]}
+mean {'wrist': [84.9, 1.1], 'hip': [83.3, 2.4], 'gap': [1.6, 1.5]}
+
+F. same 48 cases: walking, standing with full records, and standing with records as long as the walking records
+one hip walk {'2.5-20 Hz': [48.7, 1.9], 'B2': [76.4, 5.5], 'T1': [34.8, 8.9], 'B3': [24.4, 12.0]}
+one hip stand {'2.5-20 Hz': [58.6, 1.0], 'B2': [4.5, 2.4], 'T1': [91.1, 5.9], 'B3': [87.7, 4.2]}
+one hip short {'2.5-20 Hz': [53.3, 7.2], 'B2': [3.8, 1.5], 'T1': [79.5, 16.4], 'B3': [82.6, 11.6]}
+wrist walk {'2.5-20 Hz': [78.5, 3.3], 'B2': [84.0, 0.9], 'T1': [76.1, 4.5], 'B3': [69.5, 12.9]}
+wrist stand {'2.5-20 Hz': [59.4, 1.7], 'B2': [6.2, 2.0], 'T1': [91.8, 6.1], 'B3': [86.9, 4.0]}
+wrist short {'2.5-20 Hz': [54.3, 5.0], 'B2': [3.8, 2.0], 'T1': [79.5, 15.6], 'B3': [85.4, 3.1]}
+trunk walk {'2.5-20 Hz': [77.4, 3.4], 'B2': [83.8, 2.4], 'T1': [75.9, 6.5], 'B3': [66.7, 9.8]}
+trunk stand {'2.5-20 Hz': [59.0, 1.4], 'B2': [3.8, 2.2], 'T1': [92.3, 3.8], 'B3': [88.2, 4.8]}
+trunk short {'2.5-20 Hz': [55.3, 1.5], 'B2': [3.8, 1.2], 'T1': [85.0, 3.2], 'B3': [82.6, 4.7]}
+two hips walk {'2.5-20 Hz': [76.3, 7.8], 'B2': [83.0, 1.9], 'T1': [71.4, 16.8], 'B3': [69.2, 19.6]}
+two hips stand {'2.5-20 Hz': [59.4, 0.5], 'B2': [3.8, 1.2], 'T1': [93.6, 5.0], 'B3': [88.2, 2.8]}
+two hips short {'2.5-20 Hz': [52.2, 9.4], 'B2': [3.4, 1.4], 'T1': [79.5, 16.1], 'B3': [79.5, 18.4]}
+
+G. walking and standing together (%)
+one hip modes {'walk': [48.7, 1.9], 'stand': [58.6, 1.0], 'either': [83.8, 1.8]}
+one hip false alarms {'walk': [4.0, 0.7], 'stand': [3.3, 1.4], 'either': [7.2, 1.4]}
+wrist modes {'walk': [78.5, 3.3], 'stand': [59.4, 1.7], 'either': [89.7, 1.2]}
+wrist false alarms {'walk': [3.5, 1.2], 'stand': [3.6, 1.7], 'either': [6.9, 1.9]}
+trunk modes {'walk': [77.4, 3.4], 'stand': [59.0, 1.4], 'either': [89.5, 1.6]}
+trunk false alarms {'walk': [3.6, 1.2], 'stand': [4.1, 1.9], 'either': [7.4, 2.8]}
+two hips modes {'walk': [76.3, 7.8], 'stand': [59.4, 0.5], 'either': [89.8, 1.6]}
+two hips false alarms {'walk': [3.3, 1.2], 'stand': [3.5, 1.8], 'either': [6.7, 2.2]}
+
+H. weak vibration: number of detections among the realizations and sensors, and false alarms (%)
+10 N walk one hip {'T1': '0 of 10', 'B3': '0 of 10'} false alarms 11.8
+10 N walk wrist {'T1': '1 of 10', 'B3': '0 of 10'} false alarms 7.5
+10 N walk trunk {'T1': '1 of 5', 'B3': '0 of 5'} false alarms 5.7
+10 N walk two hips {'T1': '0 of 5', 'B3': '0 of 5'} false alarms 8.6
+10 N stand one hip {'T1': '10 of 10', 'B3': '10 of 10'} false alarms 0.0
+10 N stand wrist {'T1': '10 of 10', 'B3': '10 of 10'} false alarms 0.0
+10 N stand trunk {'T1': '5 of 5', 'B3': '5 of 5'} false alarms 0.0
+10 N stand two hips {'T1': '5 of 5', 'B3': '5 of 5'} false alarms 0.0
+30 N walk one hip {'T1': '1 of 10', 'B3': '0 of 10'} false alarms 9.3
+30 N walk wrist {'T1': '3 of 10', 'B3': '2 of 10'} false alarms 5.7
+30 N walk trunk {'T1': '2 of 5', 'B3': '0 of 5'} false alarms 5.0
+30 N walk two hips {'T1': '2 of 5', 'B3': '3 of 5'} false alarms 5.7
+30 N stand one hip {'T1': '10 of 10', 'B3': '10 of 10'} false alarms 0.0
+30 N stand wrist {'T1': '10 of 10', 'B3': '10 of 10'} false alarms 0.0
+30 N stand trunk {'T1': '5 of 5', 'B3': '5 of 5'} false alarms 0.0
+30 N stand two hips {'T1': '5 of 5', 'B3': '5 of 5'} false alarms 0.0
+
+I. share of index values above the threshold at multiples of the stride frequency from a mode (%)
+one {'switch|hip': 15.2, 'points': 206, 'switch|wrist': 0.4, 'switch|torso': 0.2, 'switch|hipM': 0.4, 'mean|hip': 0.5, 'mean|wrist': 0.7}
+two {'switch|hip': 30.0, 'points': 50, 'switch|wrist': 54.6, 'switch|torso': 53.2, 'switch|hipM': 49.2, 'mean|hip': 11.0, 'mean|wrist': 12.0}
+three {'switch|hip': 66.3, 'points': 46, 'switch|wrist': 5.4, 'switch|torso': 4.8, 'switch|hipM': 5.7, 'mean|hip': 0.0, 'mean|wrist': 0.9}
+four {'switch|hip': 21.0, 'points': 49, 'switch|wrist': 65.9, 'switch|torso': 65.3, 'switch|hipM': 64.1, 'mean|hip': 0.0, 'mean|wrist': 0.4}
+all {'switch|hip': 4.1, 'points': 1607, 'switch|wrist': 3.4, 'switch|torso': 3.5, 'switch|hipM': 3.3, 'mean|hip': 0.5, 'mean|wrist': 1.0}

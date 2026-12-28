@@ -1,0 +1,6 @@
+shakers and walking force  wrist -46.3 dB at 3.95 Hz | -50.0 dB at 6.01 Hz
+shakers and walking force  hip   -47.9 dB at 3.95 Hz | -52.7 dB at 6.01 Hz
+without the shakers        wrist -46.3 dB at 3.95 Hz | -50.1 dB at 6.01 Hz
+without the shakers        hip   -47.9 dB at 3.95 Hz | -52.9 dB at 6.01 Hz
+without the walking force  wrist -59.3 dB at 3.42 Hz | -59.1 dB at 6.34 Hz
+without the walking force  hip   -59.6 dB at 3.42 Hz | -60.4 dB at 6.34 Hz
